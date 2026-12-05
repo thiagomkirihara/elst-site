@@ -85,7 +85,7 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .badge-live b{color:var(--navy)}
 .dot{width:9px;height:9px;border-radius:50%;background:#17b26a;animation:ping 2s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(23,178,106,.5)}70%,100%{box-shadow:0 0 0 10px rgba(23,178,106,0)}}
-.hero h1{font-size:clamp(2.5rem,5.2vw,4.9rem);font-weight:850;font-stretch:112%}
+.hero h1{font-size:clamp(2.1rem,5vw,4.7rem);font-weight:850;font-stretch:112%}
 .hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:up 1s var(--ease) forwards}
 .hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
@@ -94,6 +94,7 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .hl::before{content:"";position:absolute;inset:.1em -.02em .02em;background:var(--yellow);z-index:-1;transform:scaleX(0);transform-origin:left;animation:swipe .8s .9s var(--ease) forwards;border-radius:6px}
 @keyframes swipe{to{transform:scaleX(1)}}
 .hero p.sub{margin:24px 0 32px;font-size:clamp(1.02rem,1.35vw,1.2rem);color:var(--txt);max-width:50ch;opacity:0;animation:fade 1s .6s forwards}
+.proof{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;font-size:.88rem;color:var(--teal);font-weight:600;opacity:0;animation:fade 1s 1s forwards}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;opacity:0;animation:fade 1s .8s forwards}
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .hv{position:relative;height:500px;perspective:1200px}
@@ -399,17 +400,18 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
     <div>
       <div class="badge-live"><span class="dot"></span><span><b>+5.000 logins</b> na nossa plataforma de cursos</span></div>
       <h1>
-        <span class="line"><span>Segurança do</span></span>
-        <span class="line"><span>trabalho <span class="hl">sem</span></span></span>
-        <span class="line"><span><span class="hl">enrolação.</span></span></span>
+        <span class="line"><span>Sua empresa</span></span>
+        <span class="line"><span><span class="hl">em conformidade</span></span></span>
+        <span class="line"><span>com as NRs.</span></span>
       </h1>
-      <p class="sub">PGR, PCMSO, LTCAT, eSocial e treinamentos de NR para empresas de 50 a mais de 1.000 funcionários.</p>
+      <p class="sub">Gestão completa de Segurança e Medicina do Trabalho — PGR, PCMSO, LTCAT, eSocial e treinamentos de NR — para empresas de 50 a mais de 1.000 colaboradores.</p>
       <div class="ctas">
         <a class="btn btn-wa" href="#" data-wa="Olá, ELST! Gostaria de um orçamento de segurança e medicina do trabalho.">
-          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Orçamento no WhatsApp
+          <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Solicitar orçamento
         </a>
-        <a class="btn btn-o" href="#solucoes">Ver soluções <span class="arr">→</span></a>
+        <a class="btn btn-o" href="#solucoes">Conheça as soluções <span class="arr">→</span></a>
       </div>
+      <div class="proof"><span>✓ Responsável técnico habilitado</span><span>✓ Atendimento em todo o processo</span><span>✓ Proposta sem compromisso</span></div>
     </div>
     <div class="hv" id="hv">
       <div class="doc" id="doc">
@@ -436,8 +438,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 <section class="sec" id="solucoes">
   <div class="wrap">
     <div class="sec-h">
-      <div><span class="eyebrow">Soluções em SST</span><h2 data-r>Tudo o que a fiscalização pede. Num só lugar.</h2></div>
-      <p class="lead" data-r>Programas, laudos e documentos prontos para auditoria, eSocial e fiscalização.</p>
+      <div><span class="eyebrow">Soluções em SST</span><h2 data-r>Toda a documentação de SST exigida por lei, em um só parceiro.</h2></div>
+      <p class="lead" data-r>Programas e laudos elaborados por equipe técnica habilitada, prontos para fiscalização, auditoria e eSocial.</p>
     </div>
     <div class="swipe-hint">Arraste para ver</div>
     <div class="sol-g">
@@ -454,12 +456,12 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   <div class="wrap tr-g">
     <div data-r>
       <span class="eyebrow">Treinamentos de NR</span>
-      <h2>Equipe treinada. Certificado na mão.</h2>
+      <h2>Equipes capacitadas. Certificados válidos.</h2>
       <div class="switch" id="sw"><span class="kn" id="kn"></span><button class="on" data-m="on">Online</button><button data-m="pre">Presencial</button></div>
-      <div class="mode on" id="m-on"><p>Plataforma própria, 24h no ar. O colaborador estuda no celular, o gestor acompanha o progresso e o certificado sai ao concluir.</p></div>
-      <div class="mode" id="m-pre"><p>O instrutor vai até a sua empresa. Teoria e prática com os equipamentos reais do dia a dia, em turmas fechadas.</p></div>
+      <div class="mode on" id="m-on"><p>Plataforma própria, disponível 24 horas. O colaborador estuda pelo celular ou computador, o gestor acompanha a evolução da equipe e o certificado é emitido ao final do curso.</p></div>
+      <div class="mode" id="m-pre"><p>Instrutores qualificados na sua empresa, com teoria e prática nos equipamentos utilizados no dia a dia e turmas exclusivas para a sua equipe.</p></div>
       <div class="courses" id="courses"></div>
-      <a class="btn btn-y" href="#" data-wa="Olá, ELST! Quero saber sobre os treinamentos de NR para minha equipe.">Quero treinar minha equipe <span class="arr">→</span></a>
+      <a class="btn btn-y" href="#" data-wa="Olá, ELST! Quero saber sobre os treinamentos de NR para minha equipe.">Solicitar proposta de treinamento <span class="arr">→</span></a>
     </div>
     <div data-r style="position:relative">
       <div class="app" id="app">
@@ -481,8 +483,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 <section class="sec" id="setores">
   <div class="wrap">
     <div class="sec-h">
-      <div><span class="eyebrow">Quem atendemos</span><h2 data-r>Cada setor tem seus riscos.</h2></div>
-      <p class="lead" data-r>Construtoras, indústrias, hospitais, comércios e eventos — com as NRs certas para cada operação.</p>
+      <div><span class="eyebrow">Quem atendemos</span><h2 data-r>Soluções sob medida para cada segmento.</h2></div>
+      <p class="lead" data-r>Construtoras, indústrias, hospitais, comércios e eventos: cada operação recebe as NRs e os programas adequados aos seus riscos.</p>
     </div>
     <div class="swipe-hint">Arraste para ver</div>
     <div class="sect-g swipe" id="sectors"></div>
@@ -493,8 +495,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 <section class="sec quote" id="orcamento">
   <div class="wrap">
     <div class="sec-h">
-      <div><span class="eyebrow">Orçamento em 30 segundos</span><h2 data-r>Monte seu pedido. A resposta vem no WhatsApp.</h2></div>
-      <p class="lead" data-r>Marque o que precisa e a mensagem já vai pronta.</p>
+      <div><span class="eyebrow">Orçamento rápido</span><h2 data-r>Solicite seu orçamento em menos de 1 minuto.</h2></div>
+      <p class="lead" data-r>Selecione os serviços desejados e receba uma proposta personalizada pelo WhatsApp.</p>
     </div>
     <div class="q-g">
       <div class="q-card" data-r>
@@ -503,14 +505,14 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
           <div class="range-w"><div class="range-v" id="q-num">100</div><input type="range" id="q-range" min="0" max="7" step="1" value="3" aria-label="Número de colaboradores"></div></div>
         <div class="q-step"><div class="lb"><i>03</i>Treinamentos</div><div class="pills" id="q-mod"></div></div>
         <div class="q-step"><div class="inp"><input id="q-emp" placeholder="Nome da empresa (opcional)" autocomplete="organization"><input id="q-seg" placeholder="Segmento (opcional)"></div></div>
-        <a class="btn btn-wa q-send" id="q-send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Enviar pedido pelo WhatsApp</a>
-        <p class="q-note">Você revisa a mensagem antes de enviar.</p>
+        <a class="btn btn-wa q-send" id="q-send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Solicitar orçamento pelo WhatsApp</a>
+        <p class="q-note">Sem compromisso. Você revisa a mensagem antes do envio.</p>
       </div>
       <div class="phone" data-r>
         <div class="ph-in">
           <div class="ph-top"><div class="av"><img src="assets/logo.png" alt=""></div><div><b>ELST Segurança do Trabalho</b><small>online</small></div></div>
           <div class="ph-body">
-            <div class="bub in">Olá! 👋 Monte seu pedido ao lado que a gente te responde por aqui.<span class="tm">agora</span></div>
+            <div class="bub in">Olá! 👋 Selecione os serviços ao lado e retornaremos com uma proposta personalizada.<span class="tm">agora</span></div>
             <div class="typing" id="typing"><i></i><i></i><i></i></div>
             <div class="bub out" id="q-prev"></div>
           </div>
@@ -524,8 +526,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   <div class="wrap ab-g">
     <div data-r>
       <span class="eyebrow">Quem é a ELST</span>
-      <h2>Segurança do trabalho é coisa séria.</h2>
-      <p class="lead" style="margin-top:18px">Atendemos de pequenos comércios a indústrias com mais de mil funcionários — incluindo empresas que prestaram serviço em festivais como Rock in Rio e Lollapalooza.</p>
+      <h2>Seriedade técnica em cada entrega.</h2>
+      <p class="lead" style="margin-top:18px">Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, incluindo empresas que prestaram serviços em eventos como Rock in Rio e Lollapalooza.</p>
       <div class="go">
         <div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
         <div><b>Gestão Ocupacional</b><p>Engenharia de segurança e medicina do trabalho cuidando de cada programa, laudo e certificado.</p></div>
@@ -533,9 +535,9 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
     </div>
     <div>
       <div class="vals swipe" id="vals">
-        <div class="val" data-r><span class="n">01</span><h3>Fidelidade</h3><p>Acompanhamos sua empresa a cada renovação, admissão e mudança de risco.</p></div>
-        <div class="val" data-r><span class="n">02</span><h3>Honestidade</h3><p>Dizemos o que você realmente precisa. Nem documento a mais, nem risco escondido.</p></div>
-        <div class="val" data-r><span class="n">03</span><h3>Seriedade</h3><p>Prazo cumprido, responsável técnico habilitado e assinatura de verdade.</p></div>
+        <div class="val" data-r><span class="n">01</span><h3>Fidelidade</h3><p>Relacionamento de longo prazo, com acompanhamento a cada renovação, admissão e mudança de risco.</p></div>
+        <div class="val" data-r><span class="n">02</span><h3>Honestidade</h3><p>Recomendamos apenas o que sua empresa realmente precisa, com transparência em cada etapa.</p></div>
+        <div class="val" data-r><span class="n">03</span><h3>Seriedade</h3><p>Prazos cumpridos, responsável técnico habilitado e documentação devidamente assinada.</p></div>
       </div>
       <div class="dots" data-for="vals"></div>
     </div>
@@ -544,7 +546,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 
 <section class="sec faq" id="duvidas">
   <div class="wrap faq-g">
-    <div><span class="eyebrow">Dúvidas</span><h2 data-r>Perguntas frequentes.</h2></div>
+    <div><span class="eyebrow">Dúvidas</span><h2 data-r>Perguntas frequentes</h2></div>
     <div id="faq"></div>
   </div>
 </section>
@@ -553,9 +555,9 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   <div class="ring"></div><div class="ring"></div><div class="ring"></div>
   <div class="wrap" style="position:relative">
     <span class="eyebrow">Fale com a ELST</span>
-    <h2>A próxima fiscalização pode ser amanhã.</h2>
-    <p class="lead">Deixe sua empresa em dia hoje. Orçamento sem compromisso.</p>
-    <a class="btn btn-y" href="#" data-wa="Olá, ELST! Quero deixar minha empresa em dia com as NRs. Podem me enviar um orçamento?"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+    <h2>Proteja sua empresa e sua equipe.</h2>
+    <p class="lead">Fale com um especialista e receba uma proposta personalizada, sem compromisso.</p>
+    <a class="btn btn-y" href="#" data-wa="Olá, ELST! Quero deixar minha empresa em dia com as NRs. Podem me enviar um orçamento?"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Falar com um especialista</a>
     <a class="phone-n" href="#" data-wa="Olá, ELST!" data-cfg="whatsappLabel"></a>
   </div>
 </section>
@@ -571,7 +573,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 </footer>
 
 <a class="wa-fab" id="fab" href="#" data-wa="Olá, ELST! Vim pelo site e gostaria de um orçamento." aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg><span>Fale com a gente</span>
+  <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg><span>Fale com um especialista</span>
 </a>
 
 <dialog id="priv">
@@ -629,14 +631,14 @@ const mh = nrs.map(([a,b]) => `<span><b>${a}</b>${b}</span>`).join(""); $("#marq
 // solutions
 const sols = [
   { k:"PGR", t:"PGR", law:"NR-01", title:"Programa de Gerenciamento de Riscos", p:"Identifica os perigos de cada função e define um plano de ação com prazos e responsáveis.", li:["Visita técnica e inventário de riscos","Plano de ação com cronograma","Base para PCMSO e eSocial"] },
-  { k:"PCMSO", t:"PCMSO", law:"NR-07", title:"Controle Médico de Saúde Ocupacional", p:"Define quais exames cada colaborador faz e quando — com a saúde da equipe acompanhada de perto.", li:["Admissional, periódico e demissional","Emissão de ASO","Relatório analítico anual"] },
-  { k:"LTCAT", t:"LTCAT", law:"Previdência", title:"Laudo das Condições Ambientais", p:"Avalia agentes nocivos e embasa aposentadoria especial, PPP e o S-2240. Evita passivo previdenciário.", li:["Agentes físicos, químicos e biológicos","Base para PPP e S-2240","Assinado por engenheiro de segurança"] },
-  { k:"OS", t:"Ordem de Serviço", law:"NR-01", title:"Ordem de Serviço de Segurança", p:"Informa cada colaborador sobre os riscos da função. Assinada por ele, protege sua empresa.", li:["Uma OS por função","Riscos, medidas e EPIs","Pronta para assinatura"] },
-  { k:"eSocial", t:"eSocial SST", law:"S-2210 · S-2220 · S-2240", title:"Eventos de SST no eSocial", p:"Eventos enviados no prazo, batendo com seus programas — sem multa e sem dor de cabeça para o RH.", li:["S-2210 · CAT","S-2220 · Monitoramento da saúde","S-2240 · Condições ambientais"] },
+  { k:"PCMSO", t:"PCMSO", law:"NR-07", title:"Controle Médico de Saúde Ocupacional", p:"Define os exames de cada função e sua periodicidade, garantindo o acompanhamento contínuo da saúde da equipe.", li:["Admissional, periódico e demissional","Emissão de ASO","Relatório analítico anual"] },
+  { k:"LTCAT", t:"LTCAT", law:"Previdência", title:"Laudo das Condições Ambientais", p:"Avalia a exposição a agentes nocivos e fundamenta a aposentadoria especial, o PPP e o S-2240, prevenindo passivos previdenciários.", li:["Agentes físicos, químicos e biológicos","Base para PPP e S-2240","Assinado por engenheiro de segurança"] },
+  { k:"OS", t:"Ordem de Serviço", law:"NR-01", title:"Ordem de Serviço de Segurança", p:"Formaliza a ciência de cada colaborador sobre os riscos da função e as medidas de prevenção, protegendo a empresa.", li:["Uma OS por função","Riscos, medidas e EPIs","Pronta para assinatura"] },
+  { k:"eSocial", t:"eSocial SST", law:"S-2210 · S-2220 · S-2240", title:"Eventos de SST no eSocial", p:"Envio dos eventos no prazo e em conformidade com seus programas, evitando multas e trazendo segurança ao RH e à contabilidade.", li:["S-2210 · CAT","S-2220 · Monitoramento da saúde","S-2240 · Condições ambientais"] },
 ];
 const ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 $("#tabs").innerHTML = sols.map((s,i) => `<button class="tab" data-i="${i}"><span class="k">${String(i+1).padStart(2,"0")}</span><span class="t">${s.t}</span><span class="pl">${ICO}</span><span class="pg"></span></button>`).join("");
-$("#panels").innerHTML = sols.map((s,i) => `<div class="panel" data-i="${i}"><div class="big">${s.k}</div><span class="law">${s.law}</span><h3>${s.title}</h3><p>${s.p}</p><ul>${s.li.map(l=>`<li>${l}</li>`).join("")}</ul><div class="foot"><a class="btn btn-y btn-sm" href="${wa(`Olá, ELST! Gostaria de um orçamento de ${s.t}.`)}" target="_blank" rel="noopener">Orçar ${s.t} <span class="arr">→</span></a></div></div>`).join("");
+$("#panels").innerHTML = sols.map((s,i) => `<div class="panel" data-i="${i}"><div class="big">${s.k}</div><span class="law">${s.law}</span><h3>${s.title}</h3><p>${s.p}</p><ul>${s.li.map(l=>`<li>${l}</li>`).join("")}</ul><div class="foot"><a class="btn btn-y btn-sm" href="${wa(`Olá, ELST! Gostaria de um orçamento de ${s.t}.`)}" target="_blank" rel="noopener">Solicitar orçamento <span class="arr">→</span></a></div></div>`).join("");
 let cur = 0, auto = true, tStart = 0, solVis = false; const DUR = 6000;
 const tabs = $$(".tab"), panels = $$(".panel");
 function show(i) { cur = i; tabs.forEach((t,j)=>t.classList.toggle("on", j===i)); panels.forEach((p,j)=>p.classList.toggle("on", j===i)); tStart = performance.now(); }
