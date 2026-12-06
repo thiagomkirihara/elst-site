@@ -182,7 +182,11 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .panel ul{list-style:none;margin-top:22px;display:grid;gap:10px}
 .panel li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
 .panel li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:5px;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f2466' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
-.panel .foot{margin-top:auto;padding-top:24px}
+.panel .foot{margin-top:auto;padding-top:24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.more-l{font-size:.9rem;font-weight:600;color:#fff;opacity:.85;border-bottom:1px solid rgba(255,255,255,.4);transition:.25s}
+.more-l:hover{opacity:1;border-color:#fff}
+.ft-s{display:flex;flex-wrap:wrap;gap:4px 16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.82rem}
+.ft-s b{color:#fff;font-weight:600}
 
 /* trainings */
 .train{background:var(--grad);color:#fff;overflow:hidden}
@@ -588,6 +592,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
       <img src="assets/logo-light.png" alt="ELST Consultoria e Treinamentos" style="height:64px;width:auto">
       <nav><a href="#solucoes">Soluções</a><a href="#treinamentos">Treinamentos</a><a href="#setores">Setores</a><a href="#sobre">Sobre</a><a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a><a href="#" id="open-priv">Privacidade</a></nav>
     </div>
+    <nav class="ft-s" aria-label="Serviços"><b>Serviços:</b><a href="/pgr/">PGR – Programa de Gerenciamento de Riscos</a></nav>
     <div class="ft-b"><span>© <span id="yr"></span> ELST Consultoria em Segurança e Medicina do Trabalho · CNPJ 54.889.291/0001-40</span><span>WhatsApp <span data-cfg="whatsappLabel"></span></span></div>
   </div>
 </footer>
@@ -650,7 +655,7 @@ const mh = nrs.map(([a,b]) => `<span><b>${a}</b>${b}</span>`).join(""); $("#marq
 
 // solutions
 const sols = [
-  { k:"PGR", t:"PGR", law:"NR-01", title:"Programa de Gerenciamento de Riscos", p:"Identifica os perigos de cada função e define um plano de ação com prazos e responsáveis.", li:["Visita técnica e inventário de riscos","Plano de ação com cronograma","Base para PCMSO e eSocial"] },
+  { k:"PGR", t:"PGR", url:"/pgr/", law:"NR-01", title:"Programa de Gerenciamento de Riscos", p:"Identifica os perigos de cada função e define um plano de ação com prazos e responsáveis.", li:["Visita técnica e inventário de riscos","Plano de ação com cronograma","Base para PCMSO e eSocial"] },
   { k:"PCMSO", t:"PCMSO", law:"NR-07", title:"Controle Médico de Saúde Ocupacional", p:"Define os exames de cada função e sua periodicidade, garantindo o acompanhamento contínuo da saúde da equipe.", li:["Admissional, periódico e demissional","Emissão de ASO","Relatório analítico anual"] },
   { k:"LTCAT", t:"LTCAT", law:"Previdência", title:"Laudo das Condições Ambientais", p:"Avalia a exposição a agentes nocivos e fundamenta a aposentadoria especial, o PPP e o S-2240, prevenindo passivos previdenciários.", li:["Agentes físicos, químicos e biológicos","Base para PPP e S-2240","Assinado por engenheiro de segurança"] },
   { k:"OS", t:"Ordem de Serviço", law:"NR-01", title:"Ordem de Serviço de Segurança", p:"Formaliza a ciência de cada colaborador sobre os riscos da função e as medidas de prevenção, protegendo a empresa.", li:["Uma OS por função","Riscos, medidas e EPIs","Pronta para assinatura"] },
@@ -658,7 +663,7 @@ const sols = [
 ];
 const ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 $("#tabs").innerHTML = sols.map((s,i) => `<button class="tab" data-i="${i}"><span class="k">${String(i+1).padStart(2,"0")}</span><span class="t">${s.t}</span><span class="pl">${ICO}</span><span class="pg"></span></button>`).join("");
-$("#panels").innerHTML = sols.map((s,i) => `<div class="panel" data-i="${i}"><div class="big">${s.k}</div><span class="law">${s.law}</span><h3>${s.title}</h3><p>${s.p}</p><ul>${s.li.map(l=>`<li>${l}</li>`).join("")}</ul><div class="foot"><a class="btn btn-y btn-sm" href="${wa(`Olá, ELST! Gostaria de um orçamento de ${s.t}.`)}" target="_blank" rel="noopener">Solicitar orçamento <span class="arr">→</span></a></div></div>`).join("");
+$("#panels").innerHTML = sols.map((s,i) => `<div class="panel" data-i="${i}"><div class="big">${s.k}</div><span class="law">${s.law}</span><h3>${s.title}</h3><p>${s.p}</p><ul>${s.li.map(l=>`<li>${l}</li>`).join("")}</ul><div class="foot"><a class="btn btn-y btn-sm" href="${wa(`Olá, ELST! Gostaria de um orçamento de ${s.t}.`)}" target="_blank" rel="noopener">Solicitar orçamento <span class="arr">→</span></a>${s.url?`<a class="more-l" href="${s.url}">Saiba mais sobre o ${s.t}</a>`:""}</div></div>`).join("");
 let cur = 0, auto = true, tStart = 0, solVis = false; const DUR = 6000;
 const tabs = $$(".tab"), panels = $$(".panel");
 function show(i) { cur = i; tabs.forEach((t,j)=>t.classList.toggle("on", j===i)); panels.forEach((p,j)=>p.classList.toggle("on", j===i)); tStart = performance.now(); }
