@@ -50,7 +50,8 @@ section{position:relative}
 header.top{position:fixed;inset:0 0 auto;z-index:90;padding:18px 0;transition:.4s}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
 header.top.solid{background:rgba(255,255,255,.88);backdrop-filter:blur(14px) saturate(1.4);box-shadow:0 1px 0 var(--line);padding:10px 0}
-.logo{height:42px;width:auto}
+.logo{height:64px;width:auto}
+@media (max-width:760px){.logo{height:50px}}
 nav.main{display:flex;align-items:center;gap:2px}
 nav.main a{padding:10px 14px;border-radius:99px;font-weight:550;font-size:.95rem;transition:.25s}
 nav.main a:hover{background:var(--ice);color:var(--teal)}
@@ -381,7 +382,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 
 <header class="top" id="top">
   <div class="wrap">
-    <a href="#inicio" aria-label="ELST — início"><img class="logo" src="assets/logo.png" alt="ELST Treinamentos"></a>
+    <a href="#inicio" aria-label="ELST — início"><img class="logo" src="assets/logo.png" alt="ELST Consultoria e Treinamentos"></a>
     <nav class="main" id="nav">
       <a href="#solucoes">Soluções</a>
       <a href="#treinamentos">Treinamentos</a>
@@ -565,7 +566,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 <footer>
   <div class="wrap">
     <div class="ft">
-      <img src="assets/logo-light.png" alt="ELST" style="height:40px;width:auto">
+      <img src="assets/logo-light.png" alt="ELST Consultoria e Treinamentos" style="height:64px;width:auto">
       <nav><a href="#solucoes">Soluções</a><a href="#treinamentos">Treinamentos</a><a href="#setores">Setores</a><a href="#sobre">Sobre</a><a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a><a href="#" id="open-priv">Privacidade</a></nav>
     </div>
     <div class="ft-b"><span>© <span id="yr"></span> ELST Consultoria em Segurança e Medicina do Trabalho · CNPJ 54.889.291/0001-40</span><span>WhatsApp <span data-cfg="whatsappLabel"></span></span></div>
