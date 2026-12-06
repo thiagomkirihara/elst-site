@@ -182,7 +182,15 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .panel ul{list-style:none;margin-top:22px;display:grid;gap:10px}
 .panel li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
 .panel li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:5px;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f2466' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
-.panel .foot{margin-top:auto;padding-top:24px}
+.panel .foot{margin-top:auto;padding-top:24px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.more-l{font-size:.9rem;font-weight:600;color:#fff;opacity:.85;border-bottom:1px solid rgba(255,255,255,.4);transition:.25s}
+.more-l:hover{opacity:1;border-color:#fff}
+.ft-s{display:flex;flex-wrap:wrap;gap:4px 16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.82rem}
+.ft-s b{color:#fff;font-weight:600}
+.sc .nrs a{transition:.25s}.sc .nrs a:hover{background:var(--yellow);color:var(--navy)}
+.ask{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;margin-top:28px;padding:22px 24px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+.ask b{font-size:1.08rem}.ask p{color:var(--txt);font-size:.95rem}
+.faq-all{display:inline-block;margin-top:22px;font-weight:650;color:var(--teal);border-bottom:1px solid rgba(5,98,125,.3)}.faq-all:hover{border-color:var(--teal)}
 
 /* trainings */
 .train{background:var(--grad);color:#fff;overflow:hidden}
@@ -194,8 +202,8 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .mode{display:none}.mode.on{display:block;animation:fade .6s}
 .mode p{color:#e2f4fb;max-width:46ch;font-size:1.05rem}
 .courses{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 30px}
-.courses span{font-family:var(--m);font-size:.72rem;padding:7px 10px;border-radius:8px;background:rgba(255,255,255,.14);transition:.25s}
-.courses span:hover{background:var(--yellow);color:var(--navy);transform:translateY(-2px)}
+.courses span,.courses a{font-family:var(--m);font-size:.72rem;padding:7px 10px;border-radius:8px;background:rgba(255,255,255,.14);transition:.25s}
+.courses span:hover,.courses a:hover{background:var(--yellow);color:var(--navy);transform:translateY(-2px)}
 .app{position:relative;background:#fff;color:var(--navy);border-radius:18px;box-shadow:0 50px 90px -40px rgba(10,30,80,.6);overflow:hidden;transform:rotate(1.5deg)}
 .app-top{display:flex;align-items:center;gap:7px;padding:11px 14px;background:var(--ice)}
 .app-top i{width:11px;height:11px;border-radius:50%}
@@ -223,12 +231,12 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .sc:hover .ic{background:var(--yellow);color:var(--navy);transform:rotate(-8deg)}
 .sc h3{font-size:1.25rem;font-weight:750;margin-top:auto;padding-top:24px}
 .sc .nrs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.sc .nrs span{font-family:var(--m);font-size:.66rem;padding:4px 7px;border-radius:6px;background:#fff;color:var(--teal);font-weight:600}
+.sc .nrs span,.sc .nrs a{font-family:var(--m);font-size:.66rem;padding:4px 7px;border-radius:6px;background:#fff;color:var(--teal);font-weight:600}
 .sc.feat{grid-column:span 2;background:var(--grad);color:#fff;border:0}
 .sc.feat .ic{background:var(--yellow);color:var(--navy)}
 .sc.feat h3{font-size:clamp(1.5rem,2.2vw,2rem);font-stretch:115%}
 .sc.feat p{color:#e2f4fb;margin-top:8px;max-width:42ch;font-size:.95rem}
-.sc.feat .nrs span{background:rgba(255,255,255,.18);color:#fff}
+.sc.feat .nrs span,.sc.feat .nrs a{background:rgba(255,255,255,.18);color:#fff}
 
 /* quote */
 .quote{background:linear-gradient(180deg,#fff,var(--ice))}
@@ -567,7 +575,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 <section class="sec faq" id="duvidas">
   <div class="wrap faq-g">
     <div><span class="eyebrow">Dúvidas</span><h2 data-r>Perguntas frequentes</h2></div>
-    <div id="faq"></div>
+    <div><div id="faq"></div><a class="faq-all" href="/duvidas-frequentes/">Ver todas as dúvidas →</a><div class="ask"><div><b>Não encontrou sua dúvida?</b><p>Fale com um de nossos especialistas pelo WhatsApp.</p></div><a class="btn btn-wa btn-sm" href="#" data-wa="Olá, ELST! Tenho uma dúvida sobre segurança e medicina do trabalho."><svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Falar com um especialista</a></div></div>
   </div>
 </section>
 
@@ -588,6 +596,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
       <img src="assets/logo-light.png" alt="ELST Consultoria e Treinamentos" style="height:64px;width:auto">
       <nav><a href="#solucoes">Soluções</a><a href="#treinamentos">Treinamentos</a><a href="#setores">Setores</a><a href="#sobre">Sobre</a><a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a><a href="#" id="open-priv">Privacidade</a></nav>
     </div>
+    <nav class="ft-s" aria-label="Serviços"><b>Serviços:</b><a href="/pgr/">PGR</a><a href="/pcmso/">PCMSO</a><a href="/ltcat/">LTCAT</a><a href="/ordem-de-servico/">Ordem de Serviço</a><a href="/esocial-sst/">eSocial SST</a><a href="/treinamentos-nr/">Treinamentos de NR</a><a href="/treinamentos-nr/nr-35/">NR 35</a><a href="/treinamentos-nr/nr-10/">NR 10</a><a href="/duvidas-frequentes/">Dúvidas frequentes</a></nav>
     <div class="ft-b"><span>© <span id="yr"></span> ELST Consultoria em Segurança e Medicina do Trabalho · CNPJ 54.889.291/0001-40</span><span>WhatsApp <span data-cfg="whatsappLabel"></span></span></div>
   </div>
 </footer>
@@ -644,21 +653,26 @@ function runDoc() {
 }
 runDoc(); setInterval(runDoc, 9000);
 
+// links das NRs para as páginas de treinamento
+const NR_URL = {"NR 01":"/pgr/","NR 07":"/pcmso/","NR 10":"/treinamentos-nr/nr-10/","NR 35":"/treinamentos-nr/nr-35/"};
+["05","06","11","12","18","23","33"].forEach(n => NR_URL["NR "+n] = "/treinamentos-nr/#nr-"+n);
+const nrLink = (code, label) => NR_URL[code] ? `<a href="${NR_URL[code]}">${label}</a>` : `<span>${label}</span>`;
+
 // marquee
 const nrs = [["NR 01","Gerenciamento de Riscos"],["NR 05","CIPA"],["NR 06","EPI"],["NR 07","PCMSO"],["NR 10","Eletricidade"],["NR 11","Empilhadeira"],["NR 12","Máquinas"],["NR 17","Ergonomia"],["NR 18","Construção civil"],["NR 23","Incêndio"],["NR 33","Espaço confinado"],["NR 35","Trabalho em altura"]];
 const mh = nrs.map(([a,b]) => `<span><b>${a}</b>${b}</span>`).join(""); $("#marq").innerHTML = mh + mh;
 
 // solutions
 const sols = [
-  { k:"PGR", t:"PGR", law:"NR-01", title:"Programa de Gerenciamento de Riscos", p:"Identifica os perigos de cada função e define um plano de ação com prazos e responsáveis.", li:["Visita técnica e inventário de riscos","Plano de ação com cronograma","Base para PCMSO e eSocial"] },
-  { k:"PCMSO", t:"PCMSO", law:"NR-07", title:"Controle Médico de Saúde Ocupacional", p:"Define os exames de cada função e sua periodicidade, garantindo o acompanhamento contínuo da saúde da equipe.", li:["Admissional, periódico e demissional","Emissão de ASO","Relatório analítico anual"] },
-  { k:"LTCAT", t:"LTCAT", law:"Previdência", title:"Laudo das Condições Ambientais", p:"Avalia a exposição a agentes nocivos e fundamenta a aposentadoria especial, o PPP e o S-2240, prevenindo passivos previdenciários.", li:["Agentes físicos, químicos e biológicos","Base para PPP e S-2240","Assinado por engenheiro de segurança"] },
-  { k:"OS", t:"Ordem de Serviço", law:"NR-01", title:"Ordem de Serviço de Segurança", p:"Formaliza a ciência de cada colaborador sobre os riscos da função e as medidas de prevenção, protegendo a empresa.", li:["Uma OS por função","Riscos, medidas e EPIs","Pronta para assinatura"] },
-  { k:"eSocial", t:"eSocial SST", law:"S-2210 · S-2220 · S-2240", title:"Eventos de SST no eSocial", p:"Envio dos eventos no prazo e em conformidade com seus programas, evitando multas e trazendo segurança ao RH e à contabilidade.", li:["S-2210 · CAT","S-2220 · Monitoramento da saúde","S-2240 · Condições ambientais"] },
+  { k:"PGR", t:"PGR", url:"/pgr/", law:"NR-01", title:"Programa de Gerenciamento de Riscos", p:"Identifica os perigos de cada função e define um plano de ação com prazos e responsáveis.", li:["Visita técnica e inventário de riscos","Plano de ação com cronograma","Base para PCMSO e eSocial"] },
+  { k:"PCMSO", t:"PCMSO", url:"/pcmso/", law:"NR-07", title:"Controle Médico de Saúde Ocupacional", p:"Define os exames de cada função e sua periodicidade, garantindo o acompanhamento contínuo da saúde da equipe.", li:["Admissional, periódico e demissional","Emissão de ASO","Relatório analítico anual"] },
+  { k:"LTCAT", t:"LTCAT", url:"/ltcat/", law:"Previdência", title:"Laudo das Condições Ambientais", p:"Avalia a exposição a agentes nocivos e fundamenta a aposentadoria especial, o PPP e o S-2240, prevenindo passivos previdenciários.", li:["Agentes físicos, químicos e biológicos","Base para PPP e S-2240","Assinado por engenheiro de segurança"] },
+  { k:"OS", t:"Ordem de Serviço", url:"/ordem-de-servico/", law:"NR-01", title:"Ordem de Serviço de Segurança", p:"Formaliza a ciência de cada colaborador sobre os riscos da função e as medidas de prevenção, protegendo a empresa.", li:["Uma OS por função","Riscos, medidas e EPIs","Pronta para assinatura"] },
+  { k:"eSocial", t:"eSocial SST", url:"/esocial-sst/", law:"S-2210 · S-2220 · S-2240", title:"Eventos de SST no eSocial", p:"Envio dos eventos no prazo e em conformidade com seus programas, evitando multas e trazendo segurança ao RH e à contabilidade.", li:["S-2210 · CAT","S-2220 · Monitoramento da saúde","S-2240 · Condições ambientais"] },
 ];
 const ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 $("#tabs").innerHTML = sols.map((s,i) => `<button class="tab" data-i="${i}"><span class="k">${String(i+1).padStart(2,"0")}</span><span class="t">${s.t}</span><span class="pl">${ICO}</span><span class="pg"></span></button>`).join("");
-$("#panels").innerHTML = sols.map((s,i) => `<div class="panel" data-i="${i}"><div class="big">${s.k}</div><span class="law">${s.law}</span><h3>${s.title}</h3><p>${s.p}</p><ul>${s.li.map(l=>`<li>${l}</li>`).join("")}</ul><div class="foot"><a class="btn btn-y btn-sm" href="${wa(`Olá, ELST! Gostaria de um orçamento de ${s.t}.`)}" target="_blank" rel="noopener">Solicitar orçamento <span class="arr">→</span></a></div></div>`).join("");
+$("#panels").innerHTML = sols.map((s,i) => `<div class="panel" data-i="${i}"><div class="big">${s.k}</div><span class="law">${s.law}</span><h3>${s.title}</h3><p>${s.p}</p><ul>${s.li.map(l=>`<li>${l}</li>`).join("")}</ul><div class="foot"><a class="btn btn-y btn-sm" href="${wa(`Olá, ELST! Gostaria de um orçamento de ${s.t}.`)}" target="_blank" rel="noopener">Solicitar orçamento <span class="arr">→</span></a>${s.url?`<a class="more-l" href="${s.url}">Saiba mais →</a>`:""}</div></div>`).join("");
 let cur = 0, auto = true, tStart = 0, solVis = false; const DUR = 6000;
 const tabs = $$(".tab"), panels = $$(".panel");
 function show(i) { cur = i; tabs.forEach((t,j)=>t.classList.toggle("on", j===i)); panels.forEach((p,j)=>p.classList.toggle("on", j===i)); tStart = performance.now(); }
@@ -678,14 +692,14 @@ const knob = b => { kn.style.width = b.offsetWidth + "px"; kn.style.transform = 
 $$("button", sw).forEach(b => b.onclick = () => { $$("button", sw).forEach(x => x.classList.toggle("on", x === b)); knob(b);
   $("#m-on").classList.toggle("on", b.dataset.m === "on"); $("#m-pre").classList.toggle("on", b.dataset.m === "pre"); });
 knob($("button.on", sw)); addEventListener("load", () => knob($("button.on", sw))); document.fonts?.ready.then(() => knob($("button.on", sw)));
-$("#courses").innerHTML = ["NR 05 · CIPA","NR 06 · EPI","NR 10 · Eletricidade","NR 11 · Empilhadeira","NR 12 · Máquinas","NR 18 · Construção","NR 23 · Brigada","NR 33 · Espaço confinado","NR 35 · Altura"].map(c=>`<span>${c}</span>`).join("");
+$("#courses").innerHTML = ["NR 05 · CIPA","NR 06 · EPI","NR 10 · Eletricidade","NR 11 · Empilhadeira","NR 12 · Máquinas","NR 18 · Construção","NR 23 · Brigada","NR 33 · Espaço confinado","NR 35 · Altura"].map(c=>nrLink(c.split(" · ")[0], c)).join("");
 new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { $$("#app .pb i").forEach((b,i) => setTimeout(() => b.style.width = b.dataset.w + "%", 300 + i*200));
   setTimeout(() => $("#toast").classList.add("on"), 2000); o.disconnect(); } }, { threshold: .4 }).observe($("#app"));
 
 // sectors
 const I = { obra:'<path d="M2 18h20M4 18v-2a8 8 0 0 1 16 0v2M12 8V5M9 9l-.5-3M15 9l.5-3"/>', fab:'<path d="M2 21V10l6 4V10l6 4V6h8v15Z"/><path d="M6 17h2M11 17h2M16 17h2"/>', hosp:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/>', ev:'<path d="M3 21 12 4l9 17Z"/><path d="M9 15h6M7 18h10"/><circle cx="12" cy="11" r="1"/>', com:'<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18M9 20v-6h6v6"/>', serr:'<path d="m14 4 6 6-3 3-6-6Z"/><path d="M11 7 3 15v3h3l8-8"/><path d="M4 21h16"/>', marc:'<path d="M3 17 17 3l4 4L7 21H3Z"/><path d="m6 14 2 2M9 11l2 2M12 8l2 2"/>' };
 const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
-const nrTags = a => `<div class="nrs">${a.map(n=>`<span>${n}</span>`).join("")}</div>`;
+const nrTags = a => `<div class="nrs">${a.map(n=>nrLink(n, n)).join("")}</div>`;
 const sects = [["obra","Construção civil",["NR 18","NR 35","NR 06"]],["fab","Linhas de produção",["NR 12","NR 11","NR 17"]],["hosp","Hospitais",["NR 32","NR 07","NR 06"]],["com","Comércio",["NR 01","NR 07","NR 23"]],["serr","Serralherias",["NR 12","NR 06","NR 18"]],["marc","Marcenarias",["NR 12","NR 06","NR 17"]]];
 $("#sectors").innerHTML = `<div class="sc feat" data-r><div class="ic">${icon("ev")}</div><h3>Eventos de grande porte</h3><p>Já atendemos empresas que prestaram serviço em festivais como Rock in Rio e Lollapalooza.</p>${nrTags(["NR 18","NR 35","NR 10"])}</div>` +
   sects.map(s => `<div class="sc" data-r><div class="ic">${icon(s[0])}</div><h3>${s[1]}</h3>${nrTags(s[2])}</div>`).join("");
