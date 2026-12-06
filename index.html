@@ -402,6 +402,15 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   [data-r]{opacity:1;transform:none}
 }
+/* etiquetas de NR com link: seta e contorno para indicar que são clicáveis */
+.courses a,.sc .nrs a{display:inline-flex;align-items:center;gap:5px;box-shadow:inset 0 0 0 1px currentColor}
+.courses a::after,.sc .nrs a::after{content:"↗";font-size:.95em;line-height:1;opacity:.85}
+.courses a{box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
+.sc .nrs a{box-shadow:inset 0 0 0 1px rgba(5,98,125,.35)}
+.sc.feat .nrs a,.sc.hl .nrs a{box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+@media (max-width:860px){.courses a,.courses span{font-size:.78rem;padding:9px 12px}.sc .nrs a,.sc .nrs span{font-size:.72rem;padding:6px 9px}}
+nav.main a{white-space:nowrap}
+@media (min-width:861px) and (max-width:1060px){nav.main a{padding:10px 9px;font-size:.88rem}.nav-cta{margin-left:4px}}
 </style>
 </head>
 <body>
@@ -415,6 +424,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
       <a href="#treinamentos">Treinamentos</a>
       <a href="#setores">Setores</a>
       <a href="#sobre">Sobre</a>
+      <a href="/duvidas-frequentes/">Dúvidas</a>
       <a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a>
       <a class="btn btn-y btn-sm nav-cta" href="#orcamento">Orçamento <span class="arr">→</span></a>
     </nav>
