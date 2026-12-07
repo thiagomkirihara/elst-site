@@ -105,7 +105,7 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .badge-live b{color:var(--navy)}
 .dot{width:9px;height:9px;border-radius:50%;background:#17b26a;animation:ping 2s infinite}
 @keyframes ping{0%{box-shadow:0 0 0 0 rgba(23,178,106,.5)}70%,100%{box-shadow:0 0 0 10px rgba(23,178,106,0)}}
-.hero h1{font-size:clamp(2.1rem,5vw,4.7rem);font-weight:850;font-stretch:112%}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.8rem);font-weight:850;font-stretch:112%}
 .hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:up 1s var(--ease) forwards}
 .hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
@@ -411,6 +411,8 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
 @media (max-width:860px){.courses a,.courses span{font-size:.78rem;padding:9px 12px}.sc .nrs a,.sc .nrs span{font-size:.72rem;padding:6px 9px}}
 nav.main a{white-space:nowrap}
 @media (min-width:861px) and (max-width:1060px){nav.main a{padding:10px 9px;font-size:.88rem}.nav-cta{margin-left:4px}}
+/* título do topo: tamanho original quando a página está em uma coluna (celular e tablet) */
+@media (max-width:1060px){.hero h1{font-size:clamp(2.1rem,5vw,4.7rem)}}
 </style>
 </head>
 <body>
