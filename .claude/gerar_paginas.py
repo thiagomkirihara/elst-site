@@ -349,6 +349,8 @@ OUTROS = [
      ["Comportamento seguro no trânsito", "Condições adversas e prevenção de acidentes"]),
     ("Manipulação de alimentos", "Capacitação em boas práticas para quem prepara, armazena ou serve alimentos: refeitórios, cozinhas industriais, restaurantes e eventos.",
      ["Higiene pessoal e do ambiente de trabalho", "Prevenção de contaminação, armazenamento e conservação"]),
+    ("Metrologia", "Capacitação no uso correto de instrumentos de medição, para equipes de produção, manutenção e controle de qualidade.",
+     ["Leitura e uso dos instrumentos de medição", "Cuidados, conservação e importância da calibração"]),
 ]
 outros = "".join(f'<div class="card nr"><div class="n">Treinamento</div><h3>{nome}</h3><p>{d}</p>{ck(li)}<p style="margin-top:16px"><a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento de {nome.lower()}.")}" target="_blank" rel="noopener">Pedir orçamento →</a></p></div>' for nome, d, li in OUTROS)
 FAQ_TR = [
@@ -453,7 +455,7 @@ pages.append(dict(path="/sobre/", crumbs=[("Sobre a ELST", "/sobre/")],
     sections=[
         sec_intro("Quem somos", "Seriedade técnica em cada entrega",
             ["A ELST Consultoria e Treinamentos é especializada em Segurança e Medicina do Trabalho. Elaboramos os programas e laudos exigidos por lei, enviamos os eventos de SST do eSocial e capacitamos equipes em treinamentos online e presenciais.",
-             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, inclusive em eventos de grande porte. Trabalhamos com todas as NRs e com treinamentos complementares, como direção defensiva e manipulação de alimentos."],
+             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, inclusive em eventos de grande porte. Trabalhamos com todas as NRs e com treinamentos complementares, como direção defensiva, manipulação de alimentos e metrologia."],
             "A ELST em destaque",
             ["Mais de 8.000 logins na nossa plataforma de cursos", "Todas as NRs: programas, laudos e treinamentos",
              "Todos os setores: indústria, construção, saúde, comércio, eventos e outros", "Responsável técnico habilitado em cada entrega",

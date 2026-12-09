@@ -30,7 +30,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
   (uma seção por NR: `#nr-05`, `#nr-06`, `#nr-10`, `#nr-11`, `#nr-12`, `#nr-18`, `#nr-23`, `#nr-33`, `#nr-35`),
   `/treinamentos-nr/nr-35/`, `/treinamentos-nr/nr-10/`, `/sobre/` (feita com o que temos; completar com ano de fundação,
   cidade, história e fotos quando o cliente mandar), `/duvidas-frequentes/` (34 perguntas, juntadas das páginas).
-  `/treinamentos-nr/` tem ainda a seção `#outros` (direção defensiva, manipulação de alimentos).
+  `/treinamentos-nr/` tem ainda a seção `#outros` (direção defensiva, manipulação de alimentos, metrologia).
 - Para mudar texto de página interna: editar `.claude/gerar_paginas.py` e rodar `python3 .claude/gerar_paginas.py`
   na raiz (reescreve as páginas e o `sitemap.xml`). Não editar o HTML gerado à mão.
 - Página nova: incluir no gerador, no rodapé da página inicial (`nav.ft-s`) e, se for NR, no mapa `NR_URL`
@@ -53,8 +53,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
   ("conforme a norma"). Exceção: "acima de 2 metros" na NR 35 (está na norma).
 - **Manter riscos psicossociais no PGR** (pedido do usuário).
 - O cliente confirmou que trabalha com **todas as NRs** e **atende todos os setores** (12/2026): pode escrever isso.
-- Outros treinamentos confirmados: direção defensiva e manipulação de alimentos. "Meteorologia" foi citada — confirmar
-  com o cliente se é isso mesmo ou metrologia antes de publicar.
+- Outros treinamentos confirmados: direção defensiva, manipulação de alimentos e metrologia (era "meteorologia" na lista; o usuário confirmou metrologia).
 - Solução APR (Análise Preliminar de Risco) incluída nas abas, sem página própria por enquanto.
 - Não inventar números (anos de mercado, quantidade de clientes) nem depoimentos.
 - Sempre verificar no celular (390px) e no computador (1280–1920px). Já houve corte do título
