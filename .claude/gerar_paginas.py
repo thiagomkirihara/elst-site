@@ -453,10 +453,10 @@ pages.append(dict(path="/sobre/", crumbs=[("Sobre a ELST", "/sobre/")],
     sections=[
         sec_intro("Quem somos", "Seriedade técnica em cada entrega",
             ["A ELST Consultoria e Treinamentos é especializada em Segurança e Medicina do Trabalho. Elaboramos os programas e laudos exigidos por lei, enviamos os eventos de SST do eSocial e capacitamos equipes em treinamentos online e presenciais.",
-             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, incluindo empresas que prestaram serviços em eventos de grande porte como Rock in Rio e Lollapalooza. Trabalhamos com todas as NRs e com treinamentos complementares, como direção defensiva e manipulação de alimentos."],
+             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, inclusive em eventos de grande porte. Trabalhamos com todas as NRs e com treinamentos complementares, como direção defensiva e manipulação de alimentos."],
             "A ELST em destaque",
             ["Mais de 8.000 logins na nossa plataforma de cursos", "Todas as NRs: programas, laudos e treinamentos",
-             "Todos os setores: indústria, construção, saúde, comércio, eventos e outros", "Clientes que atuaram no Rock in Rio e no Lollapalooza", "Responsável técnico habilitado em cada entrega",
+             "Todos os setores: indústria, construção, saúde, comércio, eventos e outros", "Responsável técnico habilitado em cada entrega",
              "Online e presencial, inclusive na sede da sua empresa"], id_="quem-somos"),
         f'''<section class="sec alt">
   <div class="wrap"><span class="eyebrow">Nossos valores</span><h2>O que guia o nosso trabalho</h2><div class="cards">{val_cards}</div></div>
