@@ -51,7 +51,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
   reciclagem, dias para dispensa de exame, e quem da equipe assina (médico/engenheiro). Usar textos gerais
   ("conforme a norma"). Exceção: "acima de 2 metros" na NR 35 (está na norma).
 - **Manter riscos psicossociais no PGR** (pedido do usuário).
-- O cliente confirmou que trabalha com **todas as NRs** (12/2026): pode escrever "todas as NRs".
+- O cliente confirmou que trabalha com **todas as NRs** e **atende todos os setores** (12/2026): pode escrever isso.
 - Outros treinamentos confirmados: direção defensiva e manipulação de alimentos. "Meteorologia" foi citada — confirmar
   com o cliente se é isso mesmo ou metrologia antes de publicar.
 - Solução APR (Análise Preliminar de Risco) incluída nas abas, sem página própria por enquanto.
