@@ -368,9 +368,9 @@ pages.append(dict(path="/treinamentos-nr/", crumbs=[("Treinamentos de NR", "/tre
         f'''<section class="sec">
   <div class="wrap grid2">
     <div><span class="eyebrow">Modalidades</span><h2>Online, presencial ou os dois</h2>
-    <p><b>Online:</b> plataforma própria, disponível 24 horas. O colaborador estuda pelo celular ou computador, o gestor acompanha a evolução da equipe e o certificado é emitido ao final do curso.</p>
+    <p><b>Online:</b> plataforma própria, disponível 24 horas. O colaborador estuda no seu ritmo, pelo celular ou computador, e recebe certificado válido, emitido no tempo combinado com a sua empresa.</p>
     <p style="margin-top:14px"><b>Presencial:</b> turmas na sua empresa, com instrutor qualificado e a parte prática exigida pelas NRs.</p></div>
-    <div class="box"><h3>Por que treinar com a ELST</h3>{ck(["Certificado com conteúdo programático, carga horária e responsável técnico", "Mais de 8.000 logins na nossa plataforma de cursos", "Turmas fechadas na sua empresa", "Acompanhamento do gestor em tempo real"])}</div>
+    <div class="box"><h3>Por que treinar com a ELST</h3>{ck(["Certificado com conteúdo programático, carga horária e responsável técnico", "Mais de 8.000 logins na nossa plataforma de cursos", "Turmas fechadas na sua empresa", "Estudo no ritmo de cada colaborador, 24 horas por dia"])}</div>
   </div>
 </section>''',
         f'''<section class="sec alt" id="cursos">
@@ -391,7 +391,7 @@ def nr_page(slug, n, nome, h1, title, desc, sub, intro, publico, conteudo, faqs,
                   sec_list("Conteúdo", "O que o treinamento aborda", conteudo),
                   f'''<section class="sec">
   <div class="wrap"><span class="eyebrow">Modalidades</span><h2>Online e presencial</h2>
-  <p style="max-width:70ch">O conteúdo teórico pode ser feito na nossa plataforma online, no ritmo de cada colaborador. Quando a norma exige parte prática, ela é feita presencialmente, inclusive na sede da sua empresa. Ao final, o trabalhador recebe certificado válido, com carga horária, conteúdo programático e responsável técnico.</p>
+  <p style="max-width:70ch">O conteúdo teórico pode ser feito na nossa plataforma online, no ritmo de cada colaborador. Quando a norma exige parte prática, ela é feita presencialmente, inclusive na sede da sua empresa. O trabalhador recebe certificado válido, com carga horária, conteúdo programático e responsável técnico, emitido no tempo combinado com a sua empresa.</p>
   <p style="margin-top:18px"><a class="txt-l" href="/treinamentos-nr/">Ver todos os treinamentos de NR →</a></p></div>
 </section>''',
                   sec_faq(f"Perguntas frequentes sobre a {n}", faqs),

@@ -35,7 +35,7 @@
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Minha empresa é pequena. Preciso de PGR e PCMSO?","acceptedAnswer":{"@type":"Answer","text":"Em regra, toda empresa com empregados registrados precisa gerenciar riscos (NR-01) e acompanhar a saúde ocupacional (NR-07). Alguns portes têm regras simplificadas — analisamos o seu caso e dizemos exatamente o que se aplica."}},
 {"@type":"Question","name":"Qual a diferença entre PGR e LTCAT?","acceptedAnswer":{"@type":"Answer","text":"O PGR é o programa de gestão dos riscos. O LTCAT é um laudo previdenciário sobre exposição a agentes nocivos, usado na aposentadoria especial e no S-2240. Um não substitui o outro."}},
-{"@type":"Question","name":"O treinamento online tem certificado?","acceptedAnswer":{"@type":"Answer","text":"Sim. Ao concluir o curso, o colaborador recebe certificado com conteúdo programático, carga horária e responsável técnico. Quando a NR exige prática, combinamos a etapa presencial."}},
+{"@type":"Question","name":"O treinamento online tem certificado?","acceptedAnswer":{"@type":"Answer","text":"Sim. O colaborador recebe certificado válido, com conteúdo programático, carga horária e responsável técnico, emitido no tempo combinado com a sua empresa. Quando a NR exige prática, combinamos a etapa presencial."}},
 {"@type":"Question","name":"Vocês atendem na minha empresa?","acceptedAnswer":{"@type":"Answer","text":"Sim. Fazemos visitas técnicas para os programas e laudos, e os treinamentos presenciais podem ser na sede da sua empresa."}}]}
 ]}
 </script>
@@ -490,7 +490,7 @@ nav.main a{white-space:nowrap}
       <span class="eyebrow">Treinamentos de NR</span>
       <h2>Equipes capacitadas. Certificados válidos.</h2>
       <div class="switch" id="sw"><span class="kn" id="kn"></span><button class="on" data-m="on">Online</button><button data-m="pre">Presencial</button></div>
-      <div class="mode on" id="m-on"><p>Plataforma própria, disponível 24 horas. O colaborador estuda pelo celular ou computador, o gestor acompanha a evolução da equipe e o certificado é emitido ao final do curso.</p></div>
+      <div class="mode on" id="m-on"><p>Plataforma própria, disponível 24 horas. O colaborador estuda no seu ritmo, pelo celular ou computador, e recebe certificado válido, emitido no tempo combinado com a sua empresa.</p></div>
       <div class="mode" id="m-pre"><p>Instrutores qualificados na sua empresa, com teoria e prática nos equipamentos utilizados no dia a dia e turmas exclusivas para a sua equipe.</p></div>
       <div class="courses" id="courses"></div>
       <a class="btn btn-y" href="#" data-wa="Olá, ELST! Quero saber sobre os treinamentos de NR para minha equipe.">Solicitar proposta de treinamento <span class="arr">→</span></a>
@@ -499,7 +499,7 @@ nav.main a{white-space:nowrap}
       <div class="app" id="app">
         <div class="app-top"><i></i><i></i><i></i><span>plataforma ELST · meus cursos</span></div>
         <div class="app-main">
-          <h4>Olá, Gestor 👋</h4>
+          <h4>Olá, Aluno 👋</h4>
           <div class="mono">4 cursos em andamento</div>
           <div class="crs"><img src="assets/selo35.jpg" alt="Selo do treinamento NR 35 trabalho em altura" loading="lazy" width="44" height="44"><div><b>NR 35 · Trabalho em altura</b><div class="pb"><i data-w="100"></i></div></div><span class="pct">100%</span></div>
           <div class="crs"><img src="assets/selo10.jpg" alt="Selo do treinamento NR 10 eletricidade" loading="lazy" width="44" height="44"><div><b>NR 10 · Eletricidade</b><div class="pb"><i data-w="72"></i></div></div><span class="pct">72%</span></div>
@@ -507,7 +507,7 @@ nav.main a{white-space:nowrap}
           <div class="crs"><img src="assets/selo06.jpg" alt="Selo do treinamento NR 06 EPI" loading="lazy" width="44" height="44"><div><b>NR 06 · EPI</b><div class="pb"><i data-w="18"></i></div></div><span class="pct">18%</span></div>
         </div>
       </div>
-      <div class="toast" id="toast"><i>✓</i><span><b>Certificado emitido!</b>NR 35 · 8 horas</span></div>
+      <div class="toast" id="toast"><i>✓</i><span><b>Certificado emitido!</b>NR 35 · Trabalho em altura</span></div>
     </div>
   </div>
 </section>
@@ -726,7 +726,7 @@ rng.oninput = upd; $("#q-emp").oninput = upd; $("#q-seg").oninput = upd; upd();
 const faqs = [
   ["Minha empresa é pequena. Preciso de PGR e PCMSO?","Em regra, toda empresa com empregados registrados precisa gerenciar riscos (NR-01) e acompanhar a saúde ocupacional (NR-07). Alguns portes têm regras simplificadas — analisamos o seu caso e dizemos exatamente o que se aplica."],
   ["Qual a diferença entre PGR e LTCAT?","O PGR é o programa de gestão dos riscos. O LTCAT é um laudo previdenciário sobre exposição a agentes nocivos, usado na aposentadoria especial e no S-2240. Um não substitui o outro."],
-  ["O treinamento online tem certificado?","Sim. Ao concluir o curso, o colaborador recebe certificado com conteúdo programático, carga horária e responsável técnico. Quando a NR exige prática, combinamos a etapa presencial."],
+  ["O treinamento online tem certificado?","Sim. O colaborador recebe certificado válido, com conteúdo programático, carga horária e responsável técnico, emitido no tempo combinado com a sua empresa. Quando a NR exige prática, combinamos a etapa presencial."],
   ["Vocês atendem na minha empresa?","Sim. Fazemos visitas técnicas para os programas e laudos, e os treinamentos presenciais podem ser na sede da sua empresa."],
 ];
 $("#faq").innerHTML = faqs.map(([q,a],i)=>`<div class="qa${i===0?" on":""}"><button aria-expanded="${i===0}">${q}<i>+</i></button><div class="ans"><div><p>${a}</p></div></div></div>`).join("");
