@@ -9,12 +9,14 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 - Nome: ELST Consultoria em Segurança e Medicina do Trabalho / ELST Consultoria e Treinamentos
 - CNPJ 54.889.291/0001-40 · WhatsApp (11) 99191-6177 (`5511991916177`)
 - Domínio: https://elstconsultoria.com.br · Plataforma de cursos: https://treinamentoonline.net.br/
-- Já atendeu empresas que prestaram serviço no Rock in Rio e no Lollapalooza; +5.000 logins na plataforma.
+- Já atendeu empresas que prestaram serviço no Rock in Rio e no Lollapalooza; +8.000 logins na plataforma (atualizado em 12/2026).
 - **Cidade/região atendida ainda não informada** — não inventar endereço.
 
 ## Hospedagem e fluxo de trabalho
 - GitHub Pages, publicado a partir da branch `main` (arquivo `CNAME`). Site estático, sem build.
-- Fluxo: alterar numa branch `claude/...` → abrir Pull Request → **o usuário faz o merge**. Nunca fazer push na `main`.
+- Fluxo: alterar numa branch `claude/...` → abrir Pull Request → **o cliente aprova a prévia** → **o usuário faz o merge**. Nunca fazer push na `main`.
+- Prévia para o cliente: Netlify ligado ao repositório (deploy preview de cada PR, com link próprio). O `netlify.toml` põe
+  `noindex` em tudo no Netlify e bloqueia `/.claude/`. Não fazer merge antes do OK do cliente.
 - Depois do merge, o site atualiza em ~2 min; se o navegador mostrar a versão antiga: Ctrl + F5.
 - A pasta `.claude/` não é publicada (o GitHub Pages ignora pastas que começam com ponto).
 
@@ -25,7 +27,9 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 - Páginas internas, todas geradas por `.claude/gerar_paginas.py` com o estilo `assets/servico.css`:
   `/pgr/`, `/pcmso/`, `/ltcat/`, `/ordem-de-servico/`, `/esocial-sst/`, `/treinamentos-nr/`
   (uma seção por NR: `#nr-05`, `#nr-06`, `#nr-10`, `#nr-11`, `#nr-12`, `#nr-18`, `#nr-23`, `#nr-33`, `#nr-35`),
-  `/treinamentos-nr/nr-35/`, `/treinamentos-nr/nr-10/`, `/duvidas-frequentes/` (34 perguntas, juntadas das páginas).
+  `/treinamentos-nr/nr-35/`, `/treinamentos-nr/nr-10/`, `/sobre/` (feita com o que temos; completar com ano de fundação,
+  cidade, história e fotos quando o cliente mandar), `/duvidas-frequentes/` (34 perguntas, juntadas das páginas).
+  `/treinamentos-nr/` tem ainda a seção `#outros` (direção defensiva, manipulação de alimentos).
 - Para mudar texto de página interna: editar `.claude/gerar_paginas.py` e rodar `python3 .claude/gerar_paginas.py`
   na raiz (reescreve as páginas e o `sitemap.xml`). Não editar o HTML gerado à mão.
 - Página nova: incluir no gerador, no rodapé da página inicial (`nav.ft-s`) e, se for NR, no mapa `NR_URL`
@@ -34,10 +38,12 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 ## Links da página inicial para as páginas internas (discretos, de propósito)
 - "Saiba mais →" ao lado de "Solicitar orçamento" em cada solução (campo `url` no array `sols`).
 - Etiquetas de NR em Treinamentos e Setores viram links via `NR_URL`/`nrLink()`; as que têm link mostram seta ↗.
-  NR 01 → /pgr/, NR 07 → /pcmso/, NR 10 e NR 35 → páginas próprias, demais → `/treinamentos-nr/#nr-XX`.
+  NR 01 → /ordem-de-servico/, NR 07 → /pcmso/, NR 10 e NR 35 → páginas próprias, demais → `/treinamentos-nr/#nr-XX`.
   NR 17 e NR 32 não têm página (ficam sem link).
 - "Dúvidas" no menu, "Ver todas as dúvidas →" e o cartão "Não encontrou sua dúvida?" com WhatsApp.
-- Linha "Serviços:" no rodapé com todas as páginas.
+- Linha "Serviços:" no rodapé com as páginas (NR 35 e NR 10 saíram do rodapé a pedido do cliente; as páginas continuam).
+- Pedido da cliente: onde aparece NR 01, escrever "NR 01 – Ordem de Serviço" (as pessoas não ligam uma coisa à outra);
+  onde aparece NR 05, "NR 05 – CIPA" (mapa `NR_LABEL` no `index.html`). PGR aparece como "PGR (antigo PPRA)".
 - Decisão: não colocar blocos grandes de links na página inicial — ela existe para converter (WhatsApp).
 
 ## Regras de conteúdo
@@ -45,7 +51,10 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
   reciclagem, dias para dispensa de exame, e quem da equipe assina (médico/engenheiro). Usar textos gerais
   ("conforme a norma"). Exceção: "acima de 2 metros" na NR 35 (está na norma).
 - **Manter riscos psicossociais no PGR** (pedido do usuário).
-- Não escrever "todas as NRs"; citar as principais + "entre outras". NR 17 e NR 20 não estão confirmadas como cursos.
+- O cliente confirmou que trabalha com **todas as NRs** (12/2026): pode escrever "todas as NRs".
+- Outros treinamentos confirmados: direção defensiva e manipulação de alimentos. "Meteorologia" foi citada — confirmar
+  com o cliente se é isso mesmo ou metrologia antes de publicar.
+- Solução APR (Análise Preliminar de Risco) incluída nas abas, sem página própria por enquanto.
 - Não inventar números (anos de mercado, quantidade de clientes) nem depoimentos.
 - Sempre verificar no celular (390px) e no computador (1280–1920px). Já houve corte do título
   "em conformidade" em telas ≥1280px — corrigido limitando o tamanho do `.hero h1` em duas colunas.

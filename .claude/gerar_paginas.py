@@ -17,7 +17,7 @@ FAVICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox=
 # Todas as páginas, para o rodapé e "outros serviços"
 SERVICOS = [("/pgr/", "PGR"), ("/pcmso/", "PCMSO"), ("/ltcat/", "LTCAT"), ("/ordem-de-servico/", "Ordem de Serviço"), ("/esocial-sst/", "eSocial SST")]
 TREINOS = [("/treinamentos-nr/", "Treinamentos de NR"), ("/treinamentos-nr/nr-35/", "NR 35"), ("/treinamentos-nr/nr-10/", "NR 10")]
-ALL_LINKS = SERVICOS + TREINOS + [("/duvidas-frequentes/", "Dúvidas frequentes")]
+ALL_LINKS = SERVICOS + TREINOS[:1] + [("/sobre/", "Sobre a ELST"), ("/duvidas-frequentes/", "Dúvidas frequentes")]
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -127,7 +127,7 @@ def page(p):
       <a href="/#solucoes">Soluções</a>
       <a href="/treinamentos-nr/">Treinamentos</a>
       <a href="/duvidas-frequentes/">Dúvidas</a>
-      <a href="/#sobre">Sobre</a>
+      <a href="/sobre/">Sobre</a>
     </nav>
   </div>
 </header>
@@ -191,9 +191,9 @@ FAQ_PGR = [
     ("O PGR substituiu o PPRA?", "Sim. Desde 2022 o PPRA deixou de existir e foi substituído pelo PGR, que é mais amplo: abrange todos os riscos ocupacionais, e não apenas os ambientais."),
     ("Quanto tempo leva para ficar pronto?", "Depende do porte da empresa e do número de funções. Após o primeiro contato, informamos o prazo exato na proposta."),
 ]
-pages.append(service_page("/pgr/", "PGR", "PGR – Programa de Gerenciamento de Riscos (NR-01) | ELST Consultoria",
-    "Elaboração de PGR conforme a NR-01, incluindo riscos psicossociais: visita técnica, inventário de riscos e plano de ação, com responsável técnico habilitado. Peça seu orçamento pelo WhatsApp (11) 99191-6177.",
-    "PGR – Programa de Gerenciamento de Riscos", "NR-01",
+pages.append(service_page("/pgr/", "PGR", "PGR (antigo PPRA) – Programa de Gerenciamento de Riscos (NR-01) | ELST",
+    "Elaboração de PGR (antigo PPRA) conforme a NR-01, incluindo riscos psicossociais: visita técnica, inventário de riscos e plano de ação, com responsável técnico habilitado. Peça seu orçamento pelo WhatsApp (11) 99191-6177.",
+    "PGR – Programa de Gerenciamento de Riscos", "NR-01 · antigo PPRA",
     "Identificamos os perigos de cada função da sua empresa e entregamos um plano de ação claro, com prazos e responsáveis — feito por responsável técnico habilitado.",
     "Olá, ELST! Gostaria de um orçamento de PGR.", "Solicitar orçamento de PGR",
     ("O que é", "O documento-base da segurança da sua empresa",
@@ -275,7 +275,7 @@ FAQ_OS = [
 ]
 pages.append(service_page("/ordem-de-servico/", "Ordem de Serviço", "Ordem de Serviço de Segurança do Trabalho (NR-01) | ELST",
     "Elaboração de Ordens de Serviço de segurança do trabalho por função, com riscos, medidas e EPIs, prontas para assinatura. Orçamento pelo WhatsApp (11) 99191-6177.",
-    "Ordem de Serviço de Segurança do Trabalho", "NR-01",
+    "Ordem de Serviço de Segurança do Trabalho", "NR-01 – Ordem de Serviço",
     "Formalizamos a ciência de cada colaborador sobre os riscos da função e as medidas de prevenção — um documento simples que protege a empresa.",
     "Olá, ELST! Gostaria de um orçamento de Ordem de Serviço.", "Solicitar orçamento de OS",
     ("O que é", "A prova de que sua equipe foi orientada",
@@ -344,6 +344,13 @@ cards = ""
 for slug, n, nome, d, li in NRS:
     extra = f'<p style="margin-top:14px"><a class="txt-l" href="{DEDICADAS[slug]}">Saiba mais sobre a {n} →</a></p>' if slug in DEDICADAS else ""
     cards += f'<div class="card nr" id="{slug}"><div class="n">{n}</div><h3>{nome}</h3><p>{d}</p>{ck(li)}{extra}<p style="margin-top:16px"><a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento {n} – {nome}.")}" target="_blank" rel="noopener">Orçamento da {n} →</a></p></div>'
+OUTROS = [
+    ("Direção defensiva", "Treinamento para motoristas e colaboradores que dirigem a serviço da empresa, com foco na prevenção de acidentes de trânsito.",
+     ["Comportamento seguro no trânsito", "Condições adversas e prevenção de acidentes"]),
+    ("Manipulação de alimentos", "Capacitação em boas práticas para quem prepara, armazena ou serve alimentos: refeitórios, cozinhas industriais, restaurantes e eventos.",
+     ["Higiene pessoal e do ambiente de trabalho", "Prevenção de contaminação, armazenamento e conservação"]),
+]
+outros = "".join(f'<div class="card nr"><div class="n">Treinamento</div><h3>{nome}</h3><p>{d}</p>{ck(li)}<p style="margin-top:16px"><a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento de {nome.lower()}.")}" target="_blank" rel="noopener">Pedir orçamento →</a></p></div>' for nome, d, li in OUTROS)
 FAQ_TR = [
     ("Treinamento de NR online é válido?", "Sim. A NR-01 permite a modalidade a distância para o conteúdo teórico, desde que cumpridos os requisitos da norma. Quando a NR exige parte prática, ela é feita presencialmente."),
     ("O certificado é válido para fiscalização?", "Sim. O certificado traz o nome do trabalhador, o conteúdo programático, a carga horária, a data, o local e a assinatura do responsável técnico, como exige a NR-01."),
@@ -352,9 +359,9 @@ FAQ_TR = [
 ]
 pages.append(dict(path="/treinamentos-nr/", crumbs=[("Treinamentos de NR", "/treinamentos-nr/")],
     title="Treinamentos de NR Online e Presenciais com Certificado | ELST",
-    desc="Treinamentos de Normas Regulamentadoras online e presenciais com certificado: NR 05, 06, 10, 11, 12, 18, 23, 33 e 35. Orçamento pelo WhatsApp (11) 99191-6177.",
+    desc="Treinamentos de Normas Regulamentadoras online e presenciais com certificado: NR 05 – CIPA, NR 06, 10, 11, 12, 18, 23, 33, 35 e demais NRs. Orçamento pelo WhatsApp (11) 99191-6177.",
     h1="Treinamentos de NR online e presenciais", tag="Com certificado",
-    sub="Capacitação nas Normas Regulamentadoras para a sua equipe, na nossa plataforma online ou presencialmente na sua empresa — com certificado válido e responsável técnico.",
+    sub="Capacitação em todas as Normas Regulamentadoras para a sua equipe, na nossa plataforma online ou presencialmente na sua empresa — com certificado válido e responsável técnico.",
     wa="Olá, ELST! Gostaria de um orçamento de treinamentos de NR.", cta="Solicitar orçamento de treinamento",
     anchor="cursos", anchor_label="Ver os cursos", faqs=FAQ_TR, service="Treinamentos de Normas Regulamentadoras",
     sections=[
@@ -363,11 +370,14 @@ pages.append(dict(path="/treinamentos-nr/", crumbs=[("Treinamentos de NR", "/tre
     <div><span class="eyebrow">Modalidades</span><h2>Online, presencial ou os dois</h2>
     <p><b>Online:</b> plataforma própria, disponível 24 horas. O colaborador estuda pelo celular ou computador, o gestor acompanha a evolução da equipe e o certificado é emitido ao final do curso.</p>
     <p style="margin-top:14px"><b>Presencial:</b> turmas na sua empresa, com instrutor qualificado e a parte prática exigida pelas NRs.</p></div>
-    <div class="box"><h3>Por que treinar com a ELST</h3>{ck(["Certificado com conteúdo programático, carga horária e responsável técnico", "Mais de 5.000 acessos na nossa plataforma de cursos", "Turmas fechadas na sua empresa", "Acompanhamento do gestor em tempo real"])}</div>
+    <div class="box"><h3>Por que treinar com a ELST</h3>{ck(["Certificado com conteúdo programático, carga horária e responsável técnico", "Mais de 8.000 logins na nossa plataforma de cursos", "Turmas fechadas na sua empresa", "Acompanhamento do gestor em tempo real"])}</div>
   </div>
 </section>''',
         f'''<section class="sec alt" id="cursos">
-  <div class="wrap"><span class="eyebrow">Cursos</span><h2>Treinamentos disponíveis</h2><div class="cards">{cards}</div></div>
+  <div class="wrap"><span class="eyebrow">Cursos</span><h2>Treinamentos disponíveis</h2><p style="max-width:70ch;margin-bottom:18px">Trabalhamos com todas as NRs. Abaixo estão os treinamentos mais procurados — se a sua empresa precisa de outra norma, fale com a gente.</p><div class="cards">{cards}</div></div>
+</section>
+<section class="sec" id="outros">
+  <div class="wrap"><span class="eyebrow">Outros treinamentos</span><h2>Além das NRs</h2><div class="cards">{outros}</div></div>
 </section>''',
         sec_faq("Perguntas frequentes sobre treinamentos", FAQ_TR), sec_related("/treinamentos-nr/"),
         sec_final("Sua equipe capacitada e certificada.", "Olá, ELST! Gostaria de um orçamento de treinamentos de NR.")]))
@@ -425,6 +435,36 @@ pages.append(nr_page("nr-10", "NR 10", "Eletricidade", "Treinamento NR 10 – Se
      "<b>Medidas de controle</b> do risco elétrico e desenergização", "<b>Equipamentos de proteção</b> coletiva e individual",
      "<b>Proteção e combate a incêndios</b> e acidentes de origem elétrica", "<b>Primeiros socorros</b> e responsabilidades"],
     FAQ_10, "Treinamento NR 10 – Segurança em Eletricidade"))
+
+# ---------- Sobre ----------
+# Feita com o que já temos. Quando o cliente mandar ano de fundação, cidade/região, história e fotos, completar aqui.
+VALORES = [("Fidelidade", "Relacionamento de longo prazo, com acompanhamento a cada renovação, admissão e mudança de risco."),
+           ("Honestidade", "Recomendamos apenas o que sua empresa realmente precisa, com transparência em cada etapa."),
+           ("Seriedade", "Prazos cumpridos, responsável técnico habilitado e documentação devidamente assinada.")]
+val_cards = "".join(f'<div class="card"><div class="n">{i+1:02d}</div><h3>{t}</h3><p>{d}</p></div>' for i, (t, d) in enumerate(VALORES))
+o_que = "".join(f'<a href="{u}">{n}</a>' for u, n in SERVICOS + TREINOS[:1])
+pages.append(dict(path="/sobre/", crumbs=[("Sobre a ELST", "/sobre/")],
+    title="Sobre a ELST – Consultoria em Segurança e Medicina do Trabalho",
+    desc="Conheça a ELST: consultoria em Segurança e Medicina do Trabalho, com PGR, PCMSO, LTCAT, eSocial SST e treinamentos de todas as NRs. Mais de 8.000 logins na nossa plataforma de cursos.",
+    h1="Sobre a ELST", tag="Consultoria em SST",
+    sub="Somos uma consultoria em Segurança e Medicina do Trabalho. Cuidamos dos programas, laudos e treinamentos da sua empresa para que ela fique em conformidade com as NRs — do primeiro contato à fiscalização.",
+    wa="Olá, ELST! Gostaria de conhecer melhor os serviços da ELST.", cta="Falar com a ELST",
+    anchor="quem-somos", anchor_label="Conheça a ELST", faqs=None,
+    sections=[
+        sec_intro("Quem somos", "Seriedade técnica em cada entrega",
+            ["A ELST Consultoria e Treinamentos é especializada em Segurança e Medicina do Trabalho. Elaboramos os programas e laudos exigidos por lei, enviamos os eventos de SST do eSocial e capacitamos equipes em treinamentos online e presenciais.",
+             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, incluindo empresas que prestaram serviços em eventos de grande porte como Rock in Rio e Lollapalooza. Trabalhamos com todas as NRs e com treinamentos complementares, como direção defensiva e manipulação de alimentos."],
+            "A ELST em destaque",
+            ["Mais de 8.000 logins na nossa plataforma de cursos", "Todas as NRs: programas, laudos e treinamentos",
+             "Clientes que atuaram no Rock in Rio e no Lollapalooza", "Responsável técnico habilitado em cada entrega",
+             "Online e presencial, inclusive na sede da sua empresa"], id_="quem-somos"),
+        f'''<section class="sec alt">
+  <div class="wrap"><span class="eyebrow">Nossos valores</span><h2>O que guia o nosso trabalho</h2><div class="cards">{val_cards}</div></div>
+</section>''',
+        f'''<section class="sec">
+  <div class="wrap"><span class="eyebrow">O que fazemos</span><h2>Toda a SST da sua empresa em um só parceiro</h2><p style="max-width:70ch;margin-bottom:18px">PGR (antigo PPRA), PCMSO, LTCAT, APR, Ordem de Serviço, eSocial SST e treinamentos de todas as NRs. Conheça cada serviço:</p><div class="more">{o_que}</div></div>
+</section>''',
+        sec_final("Vamos cuidar da SST da sua empresa?", "Olá, ELST! Gostaria de um orçamento de segurança e medicina do trabalho.")]))
 
 # ---------- Dúvidas frequentes ----------
 GRUPOS = [
