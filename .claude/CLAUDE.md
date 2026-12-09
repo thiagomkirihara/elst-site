@@ -9,7 +9,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 - Nome: ELST Consultoria em Segurança e Medicina do Trabalho / ELST Consultoria e Treinamentos
 - CNPJ 54.889.291/0001-40 · WhatsApp (11) 99191-6177 (`5511991916177`)
 - Domínio: https://elstconsultoria.com.br · Plataforma de cursos: https://treinamentoonline.net.br/
-- Já atendeu empresas que prestaram serviço no Rock in Rio e no Lollapalooza; +8.000 logins na plataforma (atualizado em 12/2026).
+- Já atendeu empresas que prestaram serviço no Rock in Rio e no Lollapalooza (a pedido do cliente, citado só no cartão "Eventos de grande porte" em Setores, não na página Sobre nem na faixa "Quem é a ELST"); +8.000 logins na plataforma (atualizado em 12/2026).
 - **Cidade/região atendida ainda não informada** — não inventar endereço.
 
 ## Hospedagem e fluxo de trabalho
