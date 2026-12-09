@@ -23,7 +23,8 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 ## Estrutura
 - `index.html` — página inicial (HTML, CSS e JS num arquivo só). Seções: `#inicio`, `#solucoes`
   (abas geradas pelo array `sols`), `#treinamentos` (etiquetas `#courses`), `#setores` (array `sects`),
-  `#orcamento`, `#sobre`, `#duvidas` (array `faqs`), `#contato`. Links do WhatsApp usam `data-wa="mensagem"`.
+  `#orcamento`, faixa "Quem é a ELST" (`.ab-s`, leva a /sobre/), `#duvidas` (array `faqs`), `#contato`.
+  "Sobre" no menu e no rodapé vai direto para a página /sobre/ (a seção grande da inicial foi removida a pedido do cliente). Links do WhatsApp usam `data-wa="mensagem"`.
 - Páginas internas, todas geradas por `.claude/gerar_paginas.py` com o estilo `assets/servico.css`:
   `/pgr/`, `/pcmso/`, `/ltcat/`, `/ordem-de-servico/`, `/esocial-sst/`, `/treinamentos-nr/`
   (uma seção por NR: `#nr-05`, `#nr-06`, `#nr-10`, `#nr-11`, `#nr-12`, `#nr-18`, `#nr-23`, `#nr-33`, `#nr-35`),

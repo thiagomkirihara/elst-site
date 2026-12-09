@@ -161,7 +161,7 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 
 /* solutions */
 .sol-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}
-.sol-g>*,.ab-g>*,.tr-g>*,.q-g>*,.hero-in>*{min-width:0}
+.sol-g>*,.tr-g>*,.q-g>*,.hero-in>*{min-width:0}
 .tabs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
 .tab{position:relative;display:grid;grid-template-columns:56px 1fr 24px;align-items:center;gap:8px;text-align:left;padding:20px 6px;border-bottom:1px solid var(--line);transition:padding .4s var(--ease),color .3s;color:#8295a8}
 .tab .k{font-family:var(--m);font-size:.76rem}
@@ -287,17 +287,9 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 @keyframes tp{50%{transform:translateY(-4px);opacity:.4}}
 
 /* about */
-.ab-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.val{border-radius:var(--r);padding:26px 22px;background:var(--paper);border:1px solid var(--line);transition:.45s var(--ease)}
-.val:hover{transform:translateY(-6px);background:#fff;box-shadow:0 26px 50px -30px rgba(5,98,125,.5)}
-.val .n{font-family:var(--m);font-size:.72rem;color:var(--cyan);font-weight:600}
-.val h3{font-size:1.45rem;font-weight:800;margin:30px 0 8px}
-.val p{font-size:.92rem;color:var(--txt)}
-.val:nth-child(2){background:var(--cyan);color:#fff;border:0}
-.val:nth-child(2):hover{background:var(--cyan)}
-.val:nth-child(2) p{color:#e8f7fe}.val:nth-child(2) .n{color:var(--yellow)}
-.go{margin-top:28px;display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -30px rgba(5,98,125,.5)}
+.ab-s{padding:64px 0}.ab-l{color:inherit}.ab-l .btn{margin-left:auto;flex:none}.ab-l:hover{border-color:var(--cyan)}
+@media(max-width:600px){.ab-l{flex-wrap:wrap}.ab-l>div:nth-child(2){flex:1 1 200px}.ab-l .btn{margin-left:0;width:100%;justify-content:center}}
+.go{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -30px rgba(5,98,125,.5)}
 .go .av{flex:none;width:54px;height:54px;border-radius:16px;background:var(--grad);display:grid;place-items:center;color:#fff}
 .go .av svg{width:28px;height:28px}
 .go b{font-size:1.1rem;font-stretch:110%}
@@ -357,7 +349,7 @@ dialog p{color:var(--txt);margin-bottom:10px;font-size:.94rem}
 dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-radius:50%;background:var(--paper);font-size:1.2rem}
 
 @media (max-width:1060px){
-  .hero-in,.sol-g,.tr-g,.q-g,.faq-g,.ab-g,.sec-h{grid-template-columns:1fr}
+  .hero-in,.sol-g,.tr-g,.q-g,.faq-g,.sec-h{grid-template-columns:1fr}
   .sec-h{gap:16px}.sec-h .lead{justify-self:start}
   .phone{display:none}
   .sect-g{grid-template-columns:1fr 1fr}
@@ -385,8 +377,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   .panel .big{font-size:7rem}
   .sc{min-height:210px}
   .sc.feat{grid-column:auto}
-  .val{min-height:220px}
-}
+  }
 @media (max-width:600px){
   .wrap{width:calc(100% - 32px)}
   .swipe{margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}
@@ -426,7 +417,7 @@ nav.main a{white-space:nowrap}
       <a href="#solucoes">Soluções</a>
       <a href="#treinamentos">Treinamentos</a>
       <a href="#setores">Setores</a>
-      <a href="#sobre">Sobre</a>
+      <a href="/sobre/">Sobre</a>
       <a href="/duvidas-frequentes/">Dúvidas</a>
       <a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a>
       <a class="btn btn-y btn-sm nav-cta" href="#orcamento">Orçamento <span class="arr">→</span></a>
@@ -564,26 +555,13 @@ nav.main a{white-space:nowrap}
   </div>
 </section>
 
-<section class="sec" id="sobre">
-  <div class="wrap ab-g">
-    <div data-r>
-      <span class="eyebrow">Quem é a ELST</span>
-      <h2>Seriedade técnica em cada entrega.</h2>
-      <p class="lead" style="margin-top:18px">Somos uma consultoria em Segurança e Medicina do Trabalho. Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, incluindo empresas que prestaram serviços em eventos como Rock in Rio e Lollapalooza.</p>
-      <div class="go">
-        <div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <div><b>Gestão Ocupacional</b><p>Engenharia de segurança e medicina do trabalho cuidando de cada programa, laudo e certificado.</p></div>
-      </div>
-      <a class="faq-all" href="/sobre/">Conheça a ELST →</a>
-    </div>
-    <div>
-      <div class="vals swipe" id="vals">
-        <div class="val" data-r><span class="n">01</span><h3>Fidelidade</h3><p>Relacionamento de longo prazo, com acompanhamento a cada renovação, admissão e mudança de risco.</p></div>
-        <div class="val" data-r><span class="n">02</span><h3>Honestidade</h3><p>Recomendamos apenas o que sua empresa realmente precisa, com transparência em cada etapa.</p></div>
-        <div class="val" data-r><span class="n">03</span><h3>Seriedade</h3><p>Prazos cumpridos, responsável técnico habilitado e documentação devidamente assinada.</p></div>
-      </div>
-      <div class="dots" data-for="vals"></div>
-    </div>
+<section class="ab-s" aria-label="Sobre a ELST">
+  <div class="wrap">
+    <a class="go ab-l" href="/sobre/" data-r>
+      <div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div><b>Quem é a ELST</b><p>Consultoria em Segurança e Medicina do Trabalho, com clientes que atuaram no Rock in Rio e no Lollapalooza.</p></div>
+      <span class="btn btn-y btn-sm">Conheça a ELST <span class="arr">→</span></span>
+    </a>
   </div>
 </section>
 
@@ -609,7 +587,7 @@ nav.main a{white-space:nowrap}
   <div class="wrap">
     <div class="ft">
       <img src="assets/logo-light.png" alt="ELST Consultoria e Treinamentos" style="height:64px;width:auto">
-      <nav><a href="#solucoes">Soluções</a><a href="#treinamentos">Treinamentos</a><a href="#setores">Setores</a><a href="#sobre">Sobre</a><a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a><a href="#" id="open-priv">Privacidade</a></nav>
+      <nav><a href="#solucoes">Soluções</a><a href="#treinamentos">Treinamentos</a><a href="#setores">Setores</a><a href="/sobre/">Sobre</a><a href="#" data-cfg-href="plataforma" target="_blank" rel="noopener">Área do aluno</a><a href="#" id="open-priv">Privacidade</a></nav>
     </div>
     <nav class="ft-s" aria-label="Serviços"><b>Serviços:</b><a href="/pgr/">PGR</a><a href="/pcmso/">PCMSO</a><a href="/ltcat/">LTCAT</a><a href="/ordem-de-servico/">Ordem de Serviço</a><a href="/esocial-sst/">eSocial SST</a><a href="/treinamentos-nr/">Treinamentos de NR</a><a href="/sobre/">Sobre a ELST</a><a href="/duvidas-frequentes/">Dúvidas frequentes</a></nav>
     <div class="ft-b"><span>© <span id="yr"></span> ELST Consultoria em Segurança e Medicina do Trabalho · CNPJ 54.889.291/0001-40</span><span>WhatsApp <span data-cfg="whatsappLabel"></span></span></div>
