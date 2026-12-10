@@ -29,7 +29,9 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 - Topo: sem "para empresas de 50 a mais de 1.000 colaboradores" (pedido do cliente: não limitar porte). Links do WhatsApp usam `data-wa="mensagem"`.
 - Páginas internas, todas geradas por `.claude/gerar_paginas.py` com o estilo `assets/servico.css`:
   `/pgr/`, `/pcmso/`, `/ltcat/`, `/ordem-de-servico/`, `/esocial-sst/`, `/treinamentos-nr/`
-  (uma seção por NR: `#nr-05`, `#nr-06`, `#nr-10`, `#nr-11`, `#nr-12`, `#nr-18`, `#nr-23`, `#nr-33`, `#nr-35`),
+  (catálogo `#cursos` com os 29 cursos da plataforma, lista `CURSOS` no gerador, enviada pelo cliente em 12/2026: cada cartão
+  tem "Ver mais sobre o curso" com resumo e orçamento; no fim, "Não encontrou o treinamento?" com WhatsApp. Âncoras `#nr-05`,
+  `#nr-11-empilhadeira`, `#loto` etc.),
   `/treinamentos-nr/nr-35/`, `/treinamentos-nr/nr-10/`, `/sobre/` (feita com o que temos; completar com ano de fundação,
   cidade, história e fotos quando o cliente mandar), `/duvidas-frequentes/` (34 perguntas, juntadas das páginas).
 - Para mudar texto de página interna: editar `.claude/gerar_paginas.py` e rodar `python3 .claude/gerar_paginas.py`
@@ -42,7 +44,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 - Etiquetas de Treinamentos na inicial: NR 05, 06, 10, 12, 18, 23, 33, 35 e "+ todas as NRs" (NR 11 saiu a pedido do cliente;
   continua na faixa que corre e na página de treinamentos). Elas viram links via `NR_URL`/`nrLink()`; as que têm link mostram seta ↗.
   NR 01 → /ordem-de-servico/, NR 07 → /pcmso/, NR 10 e NR 35 → páginas próprias, demais → `/treinamentos-nr/#nr-XX`.
-  NR 17 e NR 32 não têm página (ficam sem link).
+  A inicial NÃO lista o catálogo, só as etiquetas e o link "Ver todos os treinamentos disponíveis →" (pedido do cliente).
 - "Dúvidas" no menu, "Ver todas as dúvidas →" e o cartão "Não encontrou sua dúvida?" com WhatsApp.
 - Linha "Serviços:" no rodapé com as páginas (NR 35 e NR 10 saíram do rodapé a pedido do cliente; as páginas continuam).
 - Pedido da cliente: onde aparece NR 01, escrever "NR 01 – Ordem de Serviço" (as pessoas não ligam uma coisa à outra);

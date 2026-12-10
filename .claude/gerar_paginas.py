@@ -319,31 +319,47 @@ pages.append(service_page("/esocial-sst/", "eSocial SST", "eSocial SST – Event
     FAQ_ES, "eSocial SST sem dor de cabeça.", "Envio de eventos de SST no eSocial"))
 
 # ---------- Treinamentos de NR ----------
-NRS = [
-    ("nr-05", "NR 05", "CIPA", "Treinamento para os membros da Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA) e para o designado da CIPA.",
-     ["Carga horária conforme o grau de risco da empresa", "Investigação de acidentes, mapa de riscos e prevenção de assédio"]),
-    ("nr-06", "NR 06", "EPI", "Orientação sobre o uso correto, a guarda e a conservação dos Equipamentos de Proteção Individual.",
-     ["Responsabilidades da empresa e do trabalhador", "Uso, higienização e substituição dos EPIs"]),
-    ("nr-10", "NR 10", "Eletricidade", "Capacitação obrigatória para quem trabalha em instalações elétricas ou próximo a elas.",
-     ["Curso básico e complementar SEP", "Reciclagem conforme a norma"]),
-    ("nr-11", "NR 11", "Empilhadeira", "Capacitação para operadores de empilhadeira e outros equipamentos de movimentação de cargas.",
-     ["Operação segura e inspeção do equipamento", "Regras de movimentação e armazenagem de cargas"]),
-    ("nr-12", "NR 12", "Máquinas e equipamentos", "Treinamento para operadores e responsáveis por máquinas e equipamentos.",
-     ["Riscos da máquina e dispositivos de segurança", "Procedimentos seguros de operação e manutenção"]),
-    ("nr-18", "NR 18", "Construção civil", "Treinamento de segurança para trabalhadores da indústria da construção.",
-     ["Riscos do canteiro de obras", "Medidas de prevenção e uso de EPIs"]),
-    ("nr-23", "NR 23", "Brigada de incêndio", "Formação de brigadistas e orientação para prevenção e combate a incêndios.",
-     ["Uso de extintores e rotas de fuga", "Procedimentos de abandono de área"]),
-    ("nr-33", "NR 33", "Espaço confinado", "Capacitação para trabalhadores autorizados, vigias e supervisores de entrada em espaços confinados.",
-     ["Para trabalhadores autorizados, vigias e supervisores", "Reciclagem conforme a norma"]),
-    ("nr-35", "NR 35", "Trabalho em altura", "Capacitação obrigatória para atividades acima de 2 metros do nível inferior com risco de queda.",
-     ["Conteúdo teórico e prático", "Reciclagem conforme a norma"]),
+# Catálogo da plataforma (lista enviada pelo cliente em 12/2026). Resumos gerais, sem carga horária.
+CURSOS = [
+    ("nr-05", "NR 05", "CIPA", "Formação dos membros da CIPA e do designado: investigação de acidentes, mapa de riscos, inspeções e prevenção do assédio."),
+    ("nr-06", "NR 06", "EPI – Equipamentos de Proteção Individual", "Uso correto, guarda, higienização e conservação dos EPIs, com as responsabilidades da empresa e do trabalhador."),
+    ("nr-07", "NR 07", "Primeiros Socorros", "Como agir em uma emergência até a chegada do socorro especializado: avaliação da vítima, sangramentos, queimaduras, desmaios e reanimação."),
+    ("nr-10", "NR 10", "Segurança em Eletricidade", "Para quem trabalha em instalações elétricas ou perto delas: riscos elétricos, medidas de controle, desenergização e primeiros socorros."),
+    ("nr-10-sep", "NR 10", "SEP – Sistema Elétrico de Potência", "Curso complementar para quem atua em geração, transmissão e distribuição de energia elétrica."),
+    ("nr-11", "NR 11", "Transporte, Movimentação, Armazenagem e Manuseio de Materiais", "Boas práticas para movimentar, armazenar e manusear materiais com segurança, manualmente ou com equipamentos."),
+    ("nr-11-empilhadeira", "NR 11", "Operação com Empilhadeira", "Operação segura da empilhadeira, inspeção do equipamento, estabilidade e movimentação de cargas."),
+    ("nr-11-ponte-rolante", "NR 11", "Operação com Ponte Rolante", "Operação segura da ponte rolante, inspeção, amarração e sinalização de cargas."),
+    ("nr-12", "NR 12", "Máquinas e Equipamentos", "Riscos das máquinas, dispositivos de segurança e procedimentos seguros de operação e manutenção."),
+    ("nr-13", "NR 13", "Operador de Caldeiras e Vasos de Pressão", "Funcionamento, operação segura, riscos e prevenção de acidentes com caldeiras e vasos de pressão."),
+    ("nr-17", "NR 17", "Ergonomia", "Postura, organização do trabalho, mobiliário e pausas para prevenir dores, lesões e afastamentos."),
+    ("nr-18", "NR 18", "Construção Civil", "Riscos do canteiro de obras e as medidas de prevenção para trabalhadores da indústria da construção."),
+    ("nr-18-pta", "NR 18", "PTA – Plataforma de Trabalho Aéreo", "Operação segura de plataformas elevatórias: inspeção, limites de carga e prevenção de quedas e tombamentos."),
+    ("nr-18-balancim", "NR 18 · Anexo I", "Operador de Balancim", "Montagem, inspeção e uso seguro do balancim (andaime suspenso), com os sistemas de proteção contra quedas."),
+    ("nr-20", "NR 20", "Inflamáveis e Combustíveis", "Riscos de incêndio e explosão, armazenamento e manuseio seguro e resposta a emergências."),
+    ("nr-22", "NR 22", "Segurança e Saúde Ocupacional na Mineração", "Riscos típicos das atividades de mineração e as medidas de prevenção e controle."),
+    ("nr-23", "NR 23", "Proteção Contra Incêndios", "Prevenção e combate a princípios de incêndio, uso de extintores, rotas de fuga e abandono de área."),
+    ("nr-25", "NR 25", "Resíduos Industriais", "Identificação, manuseio, armazenamento e destinação segura dos resíduos industriais."),
+    ("nr-26", "NR 26", "Sinalização de Segurança", "Cores e símbolos de segurança, rotulagem e fichas de segurança de produtos químicos no ambiente de trabalho."),
+    ("nr-32", "NR 32", "Segurança em Serviços de Saúde", "Riscos biológicos, químicos e com perfurocortantes em hospitais, clínicas e laboratórios, e as medidas de proteção."),
+    ("nr-33", "NR 33", "Espaço Confinado", "Para trabalhadores autorizados, vigias e supervisores de entrada: riscos, monitoramento da atmosfera e resgate."),
+    ("nr-34-trabalho-a-quente", "NR 34", "Trabalho a Quente", "Soldagem, corte e outras atividades com chama ou faísca: riscos de incêndio, permissão de trabalho e prevenção."),
+    ("nr-34-eletroportateis", "NR 34", "Ferramentas Eletroportáteis", "Uso, inspeção e manutenção seguros de lixadeiras, esmerilhadeiras, furadeiras e outras ferramentas portáteis."),
+    ("nr-35", "NR 35", "Trabalho em Altura", "Para atividades acima de 2 metros do nível inferior com risco de queda: análise de risco, EPIs, sistemas de proteção e emergência."),
+    ("nr-38", "NR 38", "Limpeza Urbana e Manejo de Resíduos Sólidos", "Segurança nas atividades de coleta, varrição e manejo de resíduos, com os riscos e cuidados de cada função."),
+    ("escavadeira", "Equipamentos", "Operação com Escavadeira e Retroescavadeira", "Operação segura, inspeção do equipamento, estabilidade e cuidados na área de trabalho."),
+    ("loto", "LOTO", "Bloqueio e Etiquetagem de Energias Perigosas", "Como isolar, bloquear e sinalizar as fontes de energia antes da manutenção e limpeza de máquinas e equipamentos."),
+    ("ler-dort", "Ergonomia", "Ergonomia e Prevenção de LER/DORT", "Como prevenir lesões por esforço repetitivo com postura adequada, pausas, organização do trabalho e exercícios."),
+    ("assedio", "Saúde mental", "Prevenção ao Assédio no Ambiente de Trabalho", "O que é assédio moral e sexual, como identificar, prevenir e onde denunciar."),
 ]
 DEDICADAS = {"nr-10": "/treinamentos-nr/nr-10/", "nr-35": "/treinamentos-nr/nr-35/"}
 cards = ""
-for slug, n, nome, d, li in NRS:
-    extra = f'<p style="margin-top:14px"><a class="txt-l" href="{DEDICADAS[slug]}">Saiba mais sobre a {n} →</a></p>' if slug in DEDICADAS else ""
-    cards += f'<div class="card nr" id="{slug}"><div class="n">{n}</div><h3>{nome}</h3><p>{d}</p>{ck(li)}{extra}<p style="margin-top:16px"><a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento {n} – {nome}.")}" target="_blank" rel="noopener">Orçamento da {n} →</a></p></div>'
+for slug, n, nome, d in CURSOS:
+    extra = f' <a class="txt-l" href="{DEDICADAS[slug]}">Página completa da {n} →</a>' if slug in DEDICADAS else ""
+    cards += (f'<div class="card nr" id="{slug}"><div class="n">{n}</div><h3>{nome}</h3>'
+              f'<details><summary>Ver mais sobre o curso</summary><p>{d}{extra}</p>'
+              f'<a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento {n} – {nome}.")}" target="_blank" rel="noopener">Pedir orçamento →</a></details></div>')
+MSG_CURSO = "Olá, ELST! Procuro um treinamento que não encontrei no site."
+nao_achou = f'<div class="ask"><div><h3>Não encontrou o treinamento que procura?</h3><p>Trabalhamos com todas as NRs. Fale com a gente pelo WhatsApp e montamos o treinamento para a sua equipe.</p></div><a class="btn btn-wa" href="{wa(MSG_CURSO)}" target="_blank" rel="noopener">{WA_SVG}Falar no WhatsApp</a></div>'
 FAQ_TR = [
     ("Treinamento de NR online é válido?", "Sim. A NR-01 permite a modalidade a distância para o conteúdo teórico, desde que cumpridos os requisitos da norma. Quando a NR exige parte prática, ela é feita presencialmente."),
     ("O certificado é válido para fiscalização?", "Sim. O certificado traz o nome do trabalhador, o conteúdo programático, a carga horária, a data, o local e a assinatura do responsável técnico, como exige a NR-01."),
@@ -352,7 +368,7 @@ FAQ_TR = [
 ]
 pages.append(dict(path="/treinamentos-nr/", crumbs=[("Treinamentos de NR", "/treinamentos-nr/")],
     title="Treinamentos de NR Online e Presenciais com Certificado | ELST",
-    desc="Treinamentos de Normas Regulamentadoras online e presenciais com certificado: NR 05 – CIPA, NR 06, 10, 11, 12, 18, 23, 33, 35 e demais NRs. Orçamento pelo WhatsApp (11) 99191-6177.",
+    desc="Treinamentos de NR online e presenciais com certificado: NR 05 – CIPA, 06, 07, 10, 11, 12, 13, 17, 18, 20, 22, 23, 25, 26, 32, 33, 34, 35, 38, LOTO e mais. Orçamento pelo WhatsApp.",
     h1="Treinamentos de NR online e presenciais", tag="Com certificado",
     sub="Capacitação em todas as Normas Regulamentadoras para a sua equipe, na nossa plataforma online ou presencialmente na sua empresa — com certificado válido e responsável técnico.",
     wa="Olá, ELST! Gostaria de um orçamento de treinamentos de NR.", cta="Solicitar orçamento de treinamento",
@@ -367,7 +383,7 @@ pages.append(dict(path="/treinamentos-nr/", crumbs=[("Treinamentos de NR", "/tre
   </div>
 </section>''',
         f'''<section class="sec alt" id="cursos">
-  <div class="wrap"><span class="eyebrow">Cursos</span><h2>Treinamentos disponíveis</h2><p style="max-width:70ch;margin-bottom:18px">Trabalhamos com todas as NRs. Abaixo estão os treinamentos mais procurados — se a sua empresa precisa de outra norma, fale com a gente.</p><div class="cards">{cards}</div></div>
+  <div class="wrap"><span class="eyebrow">Cursos</span><h2>Treinamentos disponíveis</h2><p style="max-width:70ch;margin-bottom:18px">Estes são os treinamentos disponíveis na nossa plataforma. Toque em "Ver mais sobre o curso" para ler o resumo e pedir o orçamento.</p><div class="cards">{cards}</div>{nao_achou}</div>
 </section>''',
         sec_faq("Perguntas frequentes sobre treinamentos", FAQ_TR), sec_related("/treinamentos-nr/"),
         sec_final("Sua equipe capacitada e certificada.", "Olá, ELST! Gostaria de um orçamento de treinamentos de NR.")]))
