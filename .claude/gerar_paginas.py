@@ -344,15 +344,6 @@ cards = ""
 for slug, n, nome, d, li in NRS:
     extra = f'<p style="margin-top:14px"><a class="txt-l" href="{DEDICADAS[slug]}">Saiba mais sobre a {n} →</a></p>' if slug in DEDICADAS else ""
     cards += f'<div class="card nr" id="{slug}"><div class="n">{n}</div><h3>{nome}</h3><p>{d}</p>{ck(li)}{extra}<p style="margin-top:16px"><a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento {n} – {nome}.")}" target="_blank" rel="noopener">Orçamento da {n} →</a></p></div>'
-OUTROS = [
-    ("Direção defensiva", "Treinamento para motoristas e colaboradores que dirigem a serviço da empresa, com foco na prevenção de acidentes de trânsito.",
-     ["Comportamento seguro no trânsito", "Condições adversas e prevenção de acidentes"]),
-    ("Manipulação de alimentos", "Capacitação em boas práticas para quem prepara, armazena ou serve alimentos: refeitórios, cozinhas industriais, restaurantes e eventos.",
-     ["Higiene pessoal e do ambiente de trabalho", "Prevenção de contaminação, armazenamento e conservação"]),
-    ("Metrologia", "Capacitação no uso correto de instrumentos de medição, para equipes de produção, manutenção e controle de qualidade.",
-     ["Leitura e uso dos instrumentos de medição", "Cuidados, conservação e importância da calibração"]),
-]
-outros = "".join(f'<div class="card nr"><div class="n">Treinamento</div><h3>{nome}</h3><p>{d}</p>{ck(li)}<p style="margin-top:16px"><a class="btn btn-o btn-sm" href="{wa(f"Olá, ELST! Gostaria de um orçamento do treinamento de {nome.lower()}.")}" target="_blank" rel="noopener">Pedir orçamento →</a></p></div>' for nome, d, li in OUTROS)
 FAQ_TR = [
     ("Treinamento de NR online é válido?", "Sim. A NR-01 permite a modalidade a distância para o conteúdo teórico, desde que cumpridos os requisitos da norma. Quando a NR exige parte prática, ela é feita presencialmente."),
     ("O certificado é válido para fiscalização?", "Sim. O certificado traz o nome do trabalhador, o conteúdo programático, a carga horária, a data, o local e a assinatura do responsável técnico, como exige a NR-01."),
@@ -377,9 +368,6 @@ pages.append(dict(path="/treinamentos-nr/", crumbs=[("Treinamentos de NR", "/tre
 </section>''',
         f'''<section class="sec alt" id="cursos">
   <div class="wrap"><span class="eyebrow">Cursos</span><h2>Treinamentos disponíveis</h2><p style="max-width:70ch;margin-bottom:18px">Trabalhamos com todas as NRs. Abaixo estão os treinamentos mais procurados — se a sua empresa precisa de outra norma, fale com a gente.</p><div class="cards">{cards}</div></div>
-</section>
-<section class="sec" id="outros">
-  <div class="wrap"><span class="eyebrow">Outros treinamentos</span><h2>Além das NRs</h2><div class="cards">{outros}</div></div>
 </section>''',
         sec_faq("Perguntas frequentes sobre treinamentos", FAQ_TR), sec_related("/treinamentos-nr/"),
         sec_final("Sua equipe capacitada e certificada.", "Olá, ELST! Gostaria de um orçamento de treinamentos de NR.")]))
@@ -455,7 +443,7 @@ pages.append(dict(path="/sobre/", crumbs=[("Sobre a ELST", "/sobre/")],
     sections=[
         sec_intro("Quem somos", "Seriedade técnica em cada entrega",
             ["A ELST Consultoria e Treinamentos é especializada em Segurança e Medicina do Trabalho. Elaboramos os programas e laudos exigidos por lei, enviamos os eventos de SST do eSocial e capacitamos equipes em treinamentos online e presenciais.",
-             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, inclusive em eventos de grande porte. Trabalhamos com todas as NRs e com treinamentos complementares, como direção defensiva, manipulação de alimentos e metrologia."],
+             "Atendemos de pequenos comércios a indústrias com mais de mil colaboradores, inclusive em eventos de grande porte. Trabalhamos com todas as NRs."],
             "A ELST em destaque",
             ["Mais de 8.000 logins na nossa plataforma de cursos", "Todas as NRs: programas, laudos e treinamentos",
              "Todos os setores: indústria, construção, saúde, comércio, eventos e outros", "Responsável técnico habilitado em cada entrega",

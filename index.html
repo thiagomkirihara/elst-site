@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfessionalService","@id":"https://elstconsultoria.com.br/#empresa","name":"ELST Consultoria em Segurança e Medicina do Trabalho","alternateName":"ELST Consultoria e Treinamentos","url":"https://elstconsultoria.com.br/","logo":"https://elstconsultoria.com.br/assets/logo.png","image":"https://elstconsultoria.com.br/assets/logo.png","taxID":"54.889.291/0001-40","telephone":"+55 11 99191-6177","priceRange":"$$","description":"Consultoria em Segurança e Medicina do Trabalho: PGR, PCMSO, LTCAT, Ordem de Serviço, eSocial SST APR e treinamentos de todas as Normas Regulamentadoras (NR 01 – Ordem de Serviço, NR 05 – CIPA, NR 06, NR 10, NR 11, NR 12, NR 18, NR 23, NR 33, NR 35, entre outras), além de direção defensiva, manipulação de alimentos e metrologia, online e presenciais.","areaServed":{"@type":"Country","name":"Brasil"},"contactPoint":{"@type":"ContactPoint","telephone":"+55 11 99191-6177","contactType":"sales","availableLanguage":"Portuguese"},"knowsAbout":["Segurança do Trabalho","Medicina do Trabalho","PGR","PCMSO","LTCAT","eSocial SST","Normas Regulamentadoras"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços de SST","itemListElement":[
+{"@type":"ProfessionalService","@id":"https://elstconsultoria.com.br/#empresa","name":"ELST Consultoria em Segurança e Medicina do Trabalho","alternateName":"ELST Consultoria e Treinamentos","url":"https://elstconsultoria.com.br/","logo":"https://elstconsultoria.com.br/assets/logo.png","image":"https://elstconsultoria.com.br/assets/logo.png","taxID":"54.889.291/0001-40","telephone":"+55 11 99191-6177","priceRange":"$$","description":"Consultoria em Segurança e Medicina do Trabalho: PGR, PCMSO, LTCAT, Ordem de Serviço, eSocial SST APR e treinamentos de todas as Normas Regulamentadoras (NR 01 – Ordem de Serviço, NR 05 – CIPA, NR 06, NR 10, NR 11, NR 12, NR 18, NR 23, NR 33, NR 35, entre outras), online e presenciais.","areaServed":{"@type":"Country","name":"Brasil"},"contactPoint":{"@type":"ContactPoint","telephone":"+55 11 99191-6177","contactType":"sales","availableLanguage":"Portuguese"},"knowsAbout":["Segurança do Trabalho","Medicina do Trabalho","PGR","PCMSO","LTCAT","eSocial SST","Normas Regulamentadoras"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Serviços de SST","itemListElement":[
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"PGR (antigo PPRA) – Programa de Gerenciamento de Riscos (NR-01)"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"APR – Análise Preliminar de Risco"}},
 {"@type":"Offer","itemOffered":{"@type":"Service","name":"PCMSO – Programa de Controle Médico de Saúde Ocupacional (NR-07)"}},
@@ -188,7 +188,6 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .more-l:hover{opacity:1;border-color:#fff}
 .ft-s{display:flex;flex-wrap:wrap;gap:4px 16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.82rem}
 .ft-s b{color:#fff;font-weight:600}
-.sc .nrs a{transition:.25s}.sc .nrs a:hover{background:var(--yellow);color:var(--navy)}
 .ask{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;margin-top:28px;padding:22px 24px;border-radius:18px;background:#fff;border:1px solid var(--line)}
 .ask b{font-size:1.08rem}.ask p{color:var(--txt);font-size:.95rem}
 .faq-all{display:inline-block;margin-top:22px;font-weight:650;color:var(--teal);border-bottom:1px solid rgba(5,98,125,.3)}.faq-all:hover{border-color:var(--teal)}
@@ -224,20 +223,20 @@ nav.main a:hover{background:var(--ice);color:var(--teal)}
 .toast b{display:block}
 
 /* sectors */
-.sect-g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sect-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.sc:not(.feat){flex-direction:row;align-items:center;gap:16px;min-height:0;padding:16px 18px}
+.sc:not(.feat) h3{margin:0;padding:0;font-size:1.15rem}
 .sc{position:relative;background:var(--paper);border-radius:var(--r);padding:24px 22px 22px;min-height:200px;display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s,background .4s,color .4s;overflow:hidden}
 .sc:hover{box-shadow:0 26px 50px -28px rgba(5,98,125,.5);background:var(--cyan);color:#fff;transform:translateY(-6px)}
-.sc .ic{width:50px;height:50px;border-radius:15px;background:#fff;display:grid;place-items:center;color:var(--teal);transition:.4s}
+.sc .ic{flex:none;width:50px;height:50px;border-radius:15px;background:#fff;display:grid;place-items:center;color:var(--teal);transition:.4s}
 .sc .ic svg{width:26px;height:26px}
 .sc:hover .ic{background:var(--yellow);color:var(--navy);transform:rotate(-8deg)}
 .sc h3{font-size:1.25rem;font-weight:750;margin-top:auto;padding-top:24px}
-.sc .nrs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
-.sc .nrs span,.sc .nrs a{font-family:var(--m);font-size:.66rem;padding:4px 7px;border-radius:6px;background:#fff;color:var(--teal);font-weight:600}
-.sc.feat{grid-column:span 2;background:var(--grad);color:#fff;border:0}
+.sc.feat{grid-column:1/-1;flex-direction:row;align-items:center;gap:22px;min-height:0;padding:28px 26px;background:var(--grad);color:#fff;border:0}
 .sc.feat .ic{background:var(--yellow);color:var(--navy)}
-.sc.feat h3{font-size:clamp(1.5rem,2.2vw,2rem);font-stretch:115%}
+.sc.feat h3{font-size:clamp(1.5rem,2.2vw,2rem);font-stretch:115%;margin:0;padding:0}
+.sc.feat .ic{flex:none;width:60px;height:60px}
 .sc.feat p{color:#e2f4fb;margin-top:8px;max-width:42ch;font-size:.95rem}
-.sc.feat .nrs span,.sc.feat .nrs a{background:rgba(255,255,255,.18);color:#fff}
 
 /* quote */
 .quote{background:linear-gradient(180deg,#fff,var(--ice))}
@@ -287,13 +286,6 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 @keyframes tp{50%{transform:translateY(-4px);opacity:.4}}
 
 /* about */
-.ab-s{padding:64px 0}.ab-l{color:inherit}.ab-l .btn{margin-left:auto;flex:none}.ab-l:hover{border-color:var(--cyan)}
-@media(max-width:600px){.ab-l{flex-wrap:wrap}.ab-l>div:nth-child(2){flex:1 1 200px}.ab-l .btn{margin-left:0;width:100%;justify-content:center}}
-.go{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -30px rgba(5,98,125,.5)}
-.go .av{flex:none;width:54px;height:54px;border-radius:16px;background:var(--grad);display:grid;place-items:center;color:#fff}
-.go .av svg{width:28px;height:28px}
-.go b{font-size:1.1rem;font-stretch:110%}
-.go p{font-size:.9rem;color:var(--txt)}
 
 /* faq */
 .faq{background:var(--paper)}
@@ -353,6 +345,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   .sec-h{gap:16px}.sec-h .lead{justify-self:start}
   .phone{display:none}
   .sect-g{grid-template-columns:1fr 1fr}
+  .sc.feat{flex-direction:column;align-items:flex-start;gap:14px}
 }
 @media (max-width:860px){
   nav.main{position:fixed;inset:0;background:#fff;flex-direction:column;justify-content:center;gap:6px;opacity:0;visibility:hidden;transition:.4s}
@@ -375,8 +368,7 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   .panels{min-height:0}
   .panel{position:relative;inset:auto;opacity:1;visibility:visible;transform:none;padding:28px 24px}
   .panel .big{font-size:7rem}
-  .sc{min-height:210px}
-  .sc.feat{grid-column:auto}
+  .sect-g{grid-template-columns:1fr}
   }
 @media (max-width:600px){
   .wrap{width:calc(100% - 32px)}
@@ -395,12 +387,10 @@ dialog .x{position:absolute;right:16px;top:16px;width:36px;height:36px;border-ra
   [data-r]{opacity:1;transform:none}
 }
 /* etiquetas de NR com link: seta e contorno para indicar que são clicáveis */
-.courses a,.sc .nrs a{display:inline-flex;align-items:center;gap:5px;box-shadow:inset 0 0 0 1px currentColor}
-.courses a::after,.sc .nrs a::after{content:"↗";font-size:.95em;line-height:1;opacity:.85}
+.courses a{display:inline-flex;align-items:center;gap:5px;box-shadow:inset 0 0 0 1px currentColor}
+.courses a::after{content:"↗";font-size:.95em;line-height:1;opacity:.85}
 .courses a{box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
-.sc .nrs a{box-shadow:inset 0 0 0 1px rgba(5,98,125,.35)}
-.sc.feat .nrs a,.sc.hl .nrs a{box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
-@media (max-width:860px){.courses a,.courses span{font-size:.78rem;padding:9px 12px}.sc .nrs a,.sc .nrs span{font-size:.72rem;padding:6px 9px}}
+@media (max-width:860px){.courses a,.courses span{font-size:.78rem;padding:9px 12px}}
 nav.main a{white-space:nowrap}
 @media (min-width:861px) and (max-width:1060px){nav.main a{padding:10px 9px;font-size:.88rem}.nav-cta{margin-left:4px}}
 /* título do topo: tamanho original quando a página está em uma coluna (celular e tablet) */
@@ -436,7 +426,7 @@ nav.main a{white-space:nowrap}
         <span class="line"><span><span class="hl">em conformidade</span></span></span>
         <span class="line"><span>com as NRs.</span></span>
       </h1>
-      <p class="sub">Consultoria completa em Segurança e Medicina do Trabalho — PGR, PCMSO, LTCAT, eSocial e treinamentos de todas as NRs — para empresas de 50 a mais de 1.000 colaboradores.</p>
+      <p class="sub">Consultoria completa em Segurança e Medicina do Trabalho: PGR, PCMSO, LTCAT, eSocial e treinamentos de todas as NRs.</p>
       <div class="ctas">
         <a class="btn btn-wa" href="#" data-wa="Olá, ELST! Gostaria de um orçamento de segurança e medicina do trabalho.">
           <svg viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>Solicitar orçamento
@@ -518,9 +508,7 @@ nav.main a{white-space:nowrap}
       <div><span class="eyebrow">Quem atendemos</span><h2 data-r>Soluções sob medida para cada segmento.</h2></div>
       <p class="lead" data-r><b>Atendemos todos os setores.</b> Construtoras, indústrias, hospitais, comércios, eventos e muito mais: cada operação recebe as NRs e os programas adequados aos seus riscos.</p>
     </div>
-    <div class="swipe-hint">Arraste para ver</div>
-    <div class="sect-g swipe" id="sectors"></div>
-    <div class="dots" data-for="sectors"></div>
+    <div class="sect-g" id="sectors"></div>
     <a class="faq-all" href="#" data-wa="Olá, ELST! Minha empresa é do setor de ... Vocês atendem?">Não encontrou o seu setor? Atendemos todos — fale com a gente →</a>
   </div>
 </section>
@@ -552,16 +540,6 @@ nav.main a{white-space:nowrap}
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="ab-s" aria-label="Sobre a ELST">
-  <div class="wrap">
-    <a class="go ab-l" href="/sobre/" data-r>
-      <div class="av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <div><b>Quem é a ELST</b><p>Consultoria em Segurança e Medicina do Trabalho, com atendimento em todas as NRs e em todos os setores.</p></div>
-      <span class="btn btn-y btn-sm">Conheça a ELST <span class="arr">→</span></span>
-    </a>
   </div>
 </section>
 
@@ -687,17 +665,16 @@ const knob = b => { kn.style.width = b.offsetWidth + "px"; kn.style.transform = 
 $$("button", sw).forEach(b => b.onclick = () => { $$("button", sw).forEach(x => x.classList.toggle("on", x === b)); knob(b);
   $("#m-on").classList.toggle("on", b.dataset.m === "on"); $("#m-pre").classList.toggle("on", b.dataset.m === "pre"); });
 knob($("button.on", sw)); addEventListener("load", () => knob($("button.on", sw))); document.fonts?.ready.then(() => knob($("button.on", sw)));
-$("#courses").innerHTML = ["NR 05 – CIPA","NR 06 · EPI","NR 10 · Eletricidade","NR 11 · Empilhadeira","NR 12 · Máquinas","NR 18 · Construção","NR 23 · Brigada","NR 33 · Espaço confinado","NR 35 · Altura"].map(c=>nrLink(c.slice(0,5), c)).join("") + `<a href="/treinamentos-nr/">+ todas as NRs</a><a href="/treinamentos-nr/#outros">Direção defensiva</a><a href="/treinamentos-nr/#outros">Manipulação de alimentos</a><a href="/treinamentos-nr/#outros">Metrologia</a>`;
+$("#courses").innerHTML = ["NR 05 – CIPA","NR 06 · EPI","NR 10 · Eletricidade","NR 11 · Empilhadeira","NR 12 · Máquinas","NR 18 · Construção","NR 23 · Brigada","NR 33 · Espaço confinado","NR 35 · Altura"].map(c=>nrLink(c.slice(0,5), c)).join("") + `<a href="/treinamentos-nr/">+ todas as NRs</a>`;
 new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { $$("#app .pb i").forEach((b,i) => setTimeout(() => b.style.width = b.dataset.w + "%", 300 + i*200));
   setTimeout(() => $("#toast").classList.add("on"), 2000); o.disconnect(); } }, { threshold: .4 }).observe($("#app"));
 
 // sectors
 const I = { obra:'<path d="M2 18h20M4 18v-2a8 8 0 0 1 16 0v2M12 8V5M9 9l-.5-3M15 9l.5-3"/>', fab:'<path d="M2 21V10l6 4V10l6 4V6h8v15Z"/><path d="M6 17h2M11 17h2M16 17h2"/>', hosp:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/>', ev:'<path d="M3 21 12 4l9 17Z"/><path d="M9 15h6M7 18h10"/><circle cx="12" cy="11" r="1"/>', com:'<path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18M9 20v-6h6v6"/>', serr:'<path d="m14 4 6 6-3 3-6-6Z"/><path d="M11 7 3 15v3h3l8-8"/><path d="M4 21h16"/>', marc:'<path d="M3 17 17 3l4 4L7 21H3Z"/><path d="m6 14 2 2M9 11l2 2M12 8l2 2"/>' };
 const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
-const nrTags = a => `<div class="nrs">${a.map(n=>nrLink(n, NR_LABEL[n] || n)).join("")}</div>`;
-const sects = [["obra","Construção civil",["NR 18","NR 35","NR 06"]],["fab","Linhas de produção",["NR 12","NR 11","NR 17"]],["hosp","Hospitais",["NR 32","NR 07","NR 06"]],["com","Comércio",["NR 01","NR 07","NR 23"]],["serr","Serralherias",["NR 12","NR 06","NR 18"]],["marc","Marcenarias",["NR 12","NR 06","NR 17"]]];
-$("#sectors").innerHTML = `<div class="sc feat" data-r><div class="ic">${icon("ev")}</div><h3>Eventos de grande porte</h3><p>Já atendemos empresas que prestaram serviço em festivais como Rock in Rio e Lollapalooza.</p>${nrTags(["NR 18","NR 35","NR 10"])}</div>` +
-  sects.map(s => `<div class="sc" data-r><div class="ic">${icon(s[0])}</div><h3>${s[1]}</h3>${nrTags(s[2])}</div>`).join("");
+const sects = [["obra","Construção civil"],["fab","Linhas de produção"],["hosp","Hospitais"],["com","Comércio"],["serr","Serralherias"],["marc","Marcenarias"]];
+$("#sectors").innerHTML = `<div class="sc feat" data-r><div class="ic">${icon("ev")}</div><div><h3>Eventos de grande porte</h3><p>Já atendemos empresas que prestaram serviço em festivais como Rock in Rio e Lollapalooza.</p></div></div>` +
+  sects.map(s => `<div class="sc" data-r><div class="ic">${icon(s[0])}</div><h3>${s[1]}</h3></div>`).join("");
 
 // quote builder
 const SERV = ["PGR","PCMSO","LTCAT","APR","Ordem de Serviço","eSocial SST","Treinamentos NR","Exames ocupacionais","Não sei, preciso de ajuda"];

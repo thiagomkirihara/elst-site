@@ -9,7 +9,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 - Nome: ELST Consultoria em Segurança e Medicina do Trabalho / ELST Consultoria e Treinamentos
 - CNPJ 54.889.291/0001-40 · WhatsApp (11) 99191-6177 (`5511991916177`)
 - Domínio: https://elstconsultoria.com.br · Plataforma de cursos: https://treinamentoonline.net.br/
-- Já atendeu empresas que prestaram serviço no Rock in Rio e no Lollapalooza (a pedido do cliente, citado só no cartão "Eventos de grande porte" em Setores, não na página Sobre nem na faixa "Quem é a ELST"); +8.000 logins na plataforma (atualizado em 12/2026).
+- Já atendeu empresas que prestaram serviço no Rock in Rio e no Lollapalooza (confirmado pelo cliente; citado só no cartão "Eventos de grande porte" em Setores, não na página Sobre); +8.000 logins na plataforma (atualizado em 12/2026).
 - **Cidade/região atendida ainda não informada** — não inventar endereço.
 
 ## Hospedagem e fluxo de trabalho
@@ -23,14 +23,15 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 ## Estrutura
 - `index.html` — página inicial (HTML, CSS e JS num arquivo só). Seções: `#inicio`, `#solucoes`
   (abas geradas pelo array `sols`), `#treinamentos` (etiquetas `#courses`), `#setores` (array `sects`),
-  `#orcamento`, faixa "Quem é a ELST" (`.ab-s`, leva a /sobre/), `#duvidas` (array `faqs`), `#contato`.
-  "Sobre" no menu e no rodapé vai direto para a página /sobre/ (a seção grande da inicial foi removida a pedido do cliente). Links do WhatsApp usam `data-wa="mensagem"`.
+  `#orcamento`, `#duvidas` (array `faqs`), `#contato`. A página inicial não tem seção/faixa "Sobre" (pedido do cliente):
+  "Sobre" no menu e no rodapé vai direto para a página /sobre/.
+- Setores: cartões compactos (ícone + nome), sem etiquetas de NR (pedido do cliente); "Eventos de grande porte" em destaque.
+- Topo: sem "para empresas de 50 a mais de 1.000 colaboradores" (pedido do cliente: não limitar porte). Links do WhatsApp usam `data-wa="mensagem"`.
 - Páginas internas, todas geradas por `.claude/gerar_paginas.py` com o estilo `assets/servico.css`:
   `/pgr/`, `/pcmso/`, `/ltcat/`, `/ordem-de-servico/`, `/esocial-sst/`, `/treinamentos-nr/`
   (uma seção por NR: `#nr-05`, `#nr-06`, `#nr-10`, `#nr-11`, `#nr-12`, `#nr-18`, `#nr-23`, `#nr-33`, `#nr-35`),
   `/treinamentos-nr/nr-35/`, `/treinamentos-nr/nr-10/`, `/sobre/` (feita com o que temos; completar com ano de fundação,
   cidade, história e fotos quando o cliente mandar), `/duvidas-frequentes/` (34 perguntas, juntadas das páginas).
-  `/treinamentos-nr/` tem ainda a seção `#outros` (direção defensiva, manipulação de alimentos, metrologia).
 - Para mudar texto de página interna: editar `.claude/gerar_paginas.py` e rodar `python3 .claude/gerar_paginas.py`
   na raiz (reescreve as páginas e o `sitemap.xml`). Não editar o HTML gerado à mão.
 - Página nova: incluir no gerador, no rodapé da página inicial (`nav.ft-s`) e, se for NR, no mapa `NR_URL`
@@ -38,7 +39,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 
 ## Links da página inicial para as páginas internas (discretos, de propósito)
 - "Saiba mais →" ao lado de "Solicitar orçamento" em cada solução (campo `url` no array `sols`).
-- Etiquetas de NR em Treinamentos e Setores viram links via `NR_URL`/`nrLink()`; as que têm link mostram seta ↗.
+- Etiquetas de NR em Treinamentos viram links via `NR_URL`/`nrLink()`; as que têm link mostram seta ↗.
   NR 01 → /ordem-de-servico/, NR 07 → /pcmso/, NR 10 e NR 35 → páginas próprias, demais → `/treinamentos-nr/#nr-XX`.
   NR 17 e NR 32 não têm página (ficam sem link).
 - "Dúvidas" no menu, "Ver todas as dúvidas →" e o cartão "Não encontrou sua dúvida?" com WhatsApp.
@@ -53,7 +54,7 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
   ("conforme a norma"). Exceção: "acima de 2 metros" na NR 35 (está na norma).
 - **Manter riscos psicossociais no PGR** (pedido do usuário).
 - O cliente confirmou que trabalha com **todas as NRs** e **atende todos os setores** (12/2026): pode escrever isso.
-- Outros treinamentos confirmados: direção defensiva, manipulação de alimentos e metrologia (era "meteorologia" na lista; o usuário confirmou metrologia).
+- Direção defensiva, manipulação de alimentos e metrologia foram incluídos e depois **retirados a pedido do cliente** (foco em SST). Não colocar.
 - Solução APR (Análise Preliminar de Risco) incluída nas abas, sem página própria por enquanto.
 - Não inventar números (anos de mercado, quantidade de clientes) nem depoimentos.
 - Sempre verificar no celular (390px) e no computador (1280–1920px). Já houve corte do título
