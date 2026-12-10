@@ -665,7 +665,7 @@ const knob = b => { kn.style.width = b.offsetWidth + "px"; kn.style.transform = 
 $$("button", sw).forEach(b => b.onclick = () => { $$("button", sw).forEach(x => x.classList.toggle("on", x === b)); knob(b);
   $("#m-on").classList.toggle("on", b.dataset.m === "on"); $("#m-pre").classList.toggle("on", b.dataset.m === "pre"); });
 knob($("button.on", sw)); addEventListener("load", () => knob($("button.on", sw))); document.fonts?.ready.then(() => knob($("button.on", sw)));
-$("#courses").innerHTML = ["NR 05 – CIPA","NR 06 · EPI","NR 10 · Eletricidade","NR 11 · Empilhadeira","NR 12 · Máquinas","NR 18 · Construção","NR 23 · Brigada","NR 33 · Espaço confinado","NR 35 · Altura"].map(c=>nrLink(c.slice(0,5), c)).join("") + `<a href="/treinamentos-nr/">+ todas as NRs</a>`;
+$("#courses").innerHTML = ["NR 05 – CIPA","NR 06 · EPI","NR 10 · Eletricidade","NR 12 · Máquinas","NR 18 · Construção","NR 23 · Brigada","NR 33 · Espaço confinado","NR 35 · Altura"].map(c=>nrLink(c.slice(0,5), c)).join("") + `<a href="/treinamentos-nr/">+ todas as NRs</a>`;
 new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { $$("#app .pb i").forEach((b,i) => setTimeout(() => b.style.width = b.dataset.w + "%", 300 + i*200));
   setTimeout(() => $("#toast").classList.add("on"), 2000); o.disconnect(); } }, { threshold: .4 }).observe($("#app"));
 

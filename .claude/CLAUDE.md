@@ -39,7 +39,8 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
 
 ## Links da página inicial para as páginas internas (discretos, de propósito)
 - "Saiba mais →" ao lado de "Solicitar orçamento" em cada solução (campo `url` no array `sols`).
-- Etiquetas de NR em Treinamentos viram links via `NR_URL`/`nrLink()`; as que têm link mostram seta ↗.
+- Etiquetas de Treinamentos na inicial: NR 05, 06, 10, 12, 18, 23, 33, 35 e "+ todas as NRs" (NR 11 saiu a pedido do cliente;
+  continua na faixa que corre e na página de treinamentos). Elas viram links via `NR_URL`/`nrLink()`; as que têm link mostram seta ↗.
   NR 01 → /ordem-de-servico/, NR 07 → /pcmso/, NR 10 e NR 35 → páginas próprias, demais → `/treinamentos-nr/#nr-XX`.
   NR 17 e NR 32 não têm página (ficam sem link).
 - "Dúvidas" no menu, "Ver todas as dúvidas →" e o cartão "Não encontrou sua dúvida?" com WhatsApp.
