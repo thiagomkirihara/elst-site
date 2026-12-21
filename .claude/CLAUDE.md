@@ -64,6 +64,8 @@ com instruções simples, passo a passo, sem jargão. O usuário costuma mandar 
   "em conformidade" em telas ≥1280px — corrigido limitando o tamanho do `.hero h1` em duas colunas.
 
 ## SEO já feito
+- Imagem de compartilhamento (WhatsApp/Facebook/LinkedIn): `assets/compartilhar.jpg` (1200×630), usada no `og:image` de todas
+  as páginas. O logo com fundo transparente não aparecia no WhatsApp.
 - Canonical, Open Graph, dados estruturados (empresa, serviços, FAQ, breadcrumbs), `robots.txt`, `sitemap.xml` (10 URLs).
 - Google Search Console: domínio verificado por TXT no Registro.br; sitemap processado com 10 páginas;
   indexação solicitada para as 10 páginas em 06/12/2026 (status inicial "Detectada, mas não indexada" — normal).

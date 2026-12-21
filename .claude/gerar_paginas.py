@@ -108,7 +108,13 @@ def page(p):
 <meta property="og:title" content="{esc(p["title"])}">
 <meta property="og:description" content="{esc(p["desc"])}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/logo.png">
+<meta property="og:image" content="{SITE}/assets/compartilhar.jpg">
+<meta property="og:image:secure_url" content="{SITE}/assets/compartilhar.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ELST – Segurança e Medicina do Trabalho em dia">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{FAVICON}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
